@@ -1,4 +1,4 @@
-![[AppollonLogo.svg]]
+![[images/AppollonLogo.svg]]
 ---
 
 This wiki aims to explain Apollon, a project which was developed in the context of a course at the university.
