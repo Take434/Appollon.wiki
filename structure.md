@@ -2,6 +2,7 @@
 - short paragraph detailing workload distribution
 - sources, citing
 
+## structure of wiki
 - [introduction](home) (Tim)
 	- What is the project about
 		general overview
