@@ -35,6 +35,6 @@
 - [Deployment](deployment) (Tim)
 	- Azure static Web App (didnt work)
 	- Docker via ghrc and Azure
-- [Conclusion](conclusion) (Jonas; Tim)
+- [Conclusion](conclusion) (Jonas / Tim)
 	- future work?
 	- assessment of project
