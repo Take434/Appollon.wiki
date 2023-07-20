@@ -1,0 +1,40 @@
+## important to remember
+- short paragraph detailing workload distribution
+- sources, citing
+
+- [introduction](home)
+	- What is the project about
+		general overview
+	- what is discussed in the wiki
+- [market analysis](marketAnalysis)
+	- who is this project for
+	- why is there any demand for it
+	- what is the competition
+	- why website (no pwa)
+- [Prototyping](prototyping)
+	- How was the prototyping done
+	-  Design
+		- How was the design created
+		- What / why is the Logo
+- [Which Frameworks/Tools](techStack)
+	- Licensing?
+- [Workflow](workflow)
+	- Issues 
+	- Pull requests usw.
+	- linter / automated jobs
+- [Spotify API Structure](spotifyApi)
+	- Login
+	- Endpoints
+		- how to query those
+- [Database](dbSetup)
+	- Setup
+	- Model
+- [Nextjs Server Actions](next/serverActions)
+- [Boxplot visualization](visualisation/boxplot)
+- [Other Graphs](visualization/graphs)
+- [Deployment](deployment)
+	- Azure static Web App (didnt work)
+	- Docker via ghrc and Azure
+- [Conclusion](conclusion)
+	- future work?
+	- assessment of project
