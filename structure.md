@@ -39,3 +39,11 @@
 - [Conclusion](conclusion) (Jonas / Tim)
 	- future work?
 	- assessment of project
+
+- TODO
+	- Ask Michalski for spotify email
+	- polish playlist analysis page
+	- add personal stats page/endpoints
+	- enable example account
+		- special cookie?
+		- fake user with some Data from DB
