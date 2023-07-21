@@ -19,7 +19,7 @@ this is actually something to consider when testing citation [[1]](#1)
 			- the container remains stuck in a waiting state
 			- this means that the image is broken
 		- There might be problems when pulling from GHCR
-	- interesting problem ![[images/Pasted image 20230721101648.png]]
+	- interesting problem ENOTFOUND
 		- this seems to be caused by experimental fetch? https://github.com/ajnart/homarr/pull/976
 - Deployment on vercel
 
