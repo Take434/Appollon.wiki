@@ -10,10 +10,10 @@ There are already a handful of Apps, which contribute data about users listening
 
 Stats for Spotify has 4 main features:
 
-1. Displaying your top tracks ![[Pasted image 20230721164225.png]]
-2. Displaying your top artists ![[Pasted image 20230721164250.png]]
-3. Displaying your top Genres ![[Pasted image 20230721163520.png]]
-4. Displaying your recently played tracks ![[Pasted image 20230721164311.png]]
+1. Displaying your top tracks ![[StatsForSpotify_TopTracks.png]]
+2. Displaying your top artists ![[StatsForSpotify_TopArtists.png]]
+3. Displaying your top Genres ![[StatsForSpotify_TopGenres.png]]
+4. Displaying your recently played tracks ![[StatsForSpotify_RecentlyPlayed.png]]
 
 
 
