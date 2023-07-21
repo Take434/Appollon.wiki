@@ -1,6 +1,9 @@
 ## First Deployment Idea
 The Idea was to have the deployment of our app done in Microsoft Azure.
 
+## Testing cool sources
+this is actually something to consider when testing citation [1](#1)
+
 ## Problems with azure
 - the Static Web App didnt suit our needs/didnt work
 - Deployment using Docker
@@ -19,3 +22,10 @@ The Idea was to have the deployment of our app done in Microsoft Azure.
 	- interesting problem ![[images/Pasted image 20230721101648.png]]
 		- this seems to be caused by experimental fetch? https://github.com/ajnart/homarr/pull/976
 - Deployment on vercel
+
+
+
+
+## References
+<a id="1">[1]</a>
+This is a very cool source
