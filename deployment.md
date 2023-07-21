@@ -2,7 +2,7 @@
 The Idea was to have the deployment of our app done in Microsoft Azure.
 
 ## Testing cool sources
-this is actually something to consider when testing citation [1](#1)
+this is actually something to consider when testing citation [[1]](#1)
 
 ## Problems with azure
 - the Static Web App didnt suit our needs/didnt work
