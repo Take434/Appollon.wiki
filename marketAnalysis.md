@@ -1,6 +1,10 @@
+### Targeted Audience
+
 Our project generally revolves around Spotify users. The type of person can depend on whether they simply want to share their statistics with friends and family or actually are interested in getting an in-depth insight into their listening behavior, like genres/artists or more specific: a breakdown of their playlists audio features. 
 
-Spotify is the largest music streaming service in the world with a total of 515 million monthly active users at the start of 2023. This number consists of 210 million premium subscriptions and 305 million free accounts [[1]](#1). Adding onto this, is Spotifys steady increase in monthly active users across the past 8 years [[2]](#2)..
+### What's the demand for it?
+
+Spotify is the largest music streaming service in the world with a total of 515 million monthly active users at the start of 2023. This number consists of 210 million premium subscriptions and 305 million free accounts [[1]](#1). Adding onto this, is Spotifys steady increase in monthly active users across the past 8 years [[2]](#2).
 
 Furthermore Spotify has a system called "Spotify Wrapped", which is a highlight of the users activity on Spotify at the end of the year. This feature contains statistics about your most streamed tracks, favorite artists and popular playlists, supported by listening time. It also gives insights about unique tracks or genres, that u listened to.  Spotify Wrapped is a highly supported system by its users with more than 400 million social media posts featuring it in the first 3 days of its release last year, as described in a Sprout Blog [[3]](#3).
 
@@ -14,8 +18,20 @@ Stats for Spotify has 4 main features:
 2. Displaying your top artists ![[images/StatsForSpotify_TopArtists.png]]
 3. Displaying your top Genres ![[images/StatsForSpotify_TopGenres.png]]
 4. Displaying your recently played tracks ![[images/StatsForSpotify_RecentlyPlayed.png]]
+source: [[4]](#4)
 
+Furthermore it allows you to change the time period of your rankings between the last 4 weeks, the last 6 months and of all time.
+This website enables simple usage of these 4 features and has a really basic design with the focus on the actual data. All of this data can be collected straight from the API without any processing, the only thing required for that, is the permission from the User.
+If interested in the raw data, this is a great website for that.
+What we didn't like about this website however is, that design was not in the developers' focus and it only supplies very generic data. The Spotify API offers much more data than this website displays, like:
 
+1. information about genres for tracks and artists
+2. audio features for tracks
+3. recommendations based on artists/tracks/genres and said audio features
+
+Due to this, our applications focus was heavily on the design and on contributing more detailed data. At the time of writing this, the recommendations are not yet implemented, though it is something for the future.
+
+### Why a website?
 
 
 ## References
@@ -28,6 +44,6 @@ Spotify monthly active users by statista
 <a id="3">[3]<a/>
 Sprout Blog by Katie Woods
 [Link](https://sproutsocial.com/insights/spotify-wrapped/)
-<a id="3">[3]<a/>
+<a id="4">[4]<a/>
 Stats for Spotify Images
 [Link](https://www.statsforspotify.com/)
