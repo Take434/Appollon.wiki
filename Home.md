@@ -19,10 +19,10 @@ There are more things that need implementation before the app can move on from p
 
 ## Scope of the University Project
 The Project took place over the span of approximately 4 months, therefore the focus was not on creating a finished product. Instead the task was pretty open and let the students choose in which aspects of the project they wanted to invest more time.  
-In the case of Appollon the focus was prototyping as well as actual implementation and deployment. Because of this, the market analysis is less detailed and no beta testing or studies were conducted.
+In the case of Appollon the focus is prototyping as well as actual implementation and deployment. Because of this, the market analysis is less detailed and no beta testing or studies were conducted.
 
 ### Workload distribution
-Appollon was implemented by two students, Jonas (HappyChickenESL on Github) and Tim (Take434). Very detailed information about the  division of work concerning implementation can be viewed in this repo, but that does not include graphics, prototyping and research. The following is an estimate.
+Appollon is implemented by two students, Jonas (HappyChickenESL on Github) and Tim (Take434). Very detailed information about the  division of work concerning implementation can be viewed in this repo, but that does not include graphics, prototyping and research. The following is an estimate.
 - idea generation / brainstorming (both)
 - market analysis (Jonas)
 - Prototyping (Tim)
