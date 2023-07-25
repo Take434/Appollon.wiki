@@ -14,10 +14,10 @@ There are already a handful of Apps, which contribute data about users listening
 
 Stats for Spotify has 4 main features:
 
-1. Displaying your top tracks ![[images/StatsForSpotify_TopTracks.png]]
-2. Displaying your top artists ![[images/StatsForSpotify_TopArtists.png]]
-3. Displaying your top Genres ![[images/StatsForSpotify_TopGenres.png]]
-4. Displaying your recently played tracks ![[images/StatsForSpotify_RecentlyPlayed.png]]
+1. Displaying your top tracks ![](images/StatsForSpotify_TopTracks.png)
+2. Displaying your top artists ![](images/StatsForSpotify_TopArtists.png)
+3. Displaying your top Genres ![](images/StatsForSpotify_TopGenres.png)
+4. Displaying your recently played tracks ![](images/StatsForSpotify_RecentlyPlayed.png)
 source: [[4]](#4)
 
 Furthermore it allows you to change the time period of your rankings between the last 4 weeks, the last 6 months and of all time.
@@ -37,13 +37,13 @@ Due to this, our applications focus was heavily on the design and on contributin
 ## References
 <a id="1">[1]<a/>
 Spotify Finances pdf
-[Link](https://s29.q4cdn.com/175625835/files/doc_financials/2023/Shareholder-Deck-Q1-2023-FINAL.pdf)
+[Link](https://s29.q4cdn.com/175625835/files/doc_financials/2023/Shareholder-Deck-Q1-2023-FINAL.pdf)  
 <a id="2">[2]<a/>
 Spotify monthly active users by statista
-[Link](https://www.statista.com/statistics/367739/spotify-global-mau/)
+[Link](https://www.statista.com/statistics/367739/spotify-global-mau/)  
 <a id="3">[3]<a/>
 Sprout Blog by Katie Woods
-[Link](https://sproutsocial.com/insights/spotify-wrapped/)
+[Link](https://sproutsocial.com/insights/spotify-wrapped/)  
 <a id="4">[4]<a/>
 Stats for Spotify Images
 [Link](https://www.statsforspotify.com/)

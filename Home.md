@@ -1,4 +1,4 @@
-![[images/AppollonLogo.svg]]
+![](images/AppollonLogo.svg)
 ---
 
 This wiki aims to explain Appollon, a project which was developed in the context of a course at the university.
