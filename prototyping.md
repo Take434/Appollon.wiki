@@ -14,8 +14,7 @@ When developing any application, the information architecture is essential to th
 	- different genres in playlist
 	- artists in playlist
 	- audio features of songs in playlist
-- listening history
-- about page
+- listening history  
 Furthermore a login page, a home page and a loading screen would be needed.
 
 There is already a hierarchy apparent here. "Personal Statistics", "Playlist Statistics" and "Listening History" are the most general categories the features can be grouped in. 
@@ -24,9 +23,18 @@ There is already a hierarchy apparent here. "Personal Statistics", "Playlist Sta
 Due to the nature of the information architecture the navigation is pretty simple to conceptualize each of the categories will be its own page.
 
 ## Wireframing
-Wireframing is another very important step in UX Design [[3]](#3), it 
+Wireframing is another very important step in UX Design [[3]](#3). This process describes the creation of wireframes, which are simple concepts of the different pages of an app, that focus on structure and functionality opposed to the final design and details like colors [[3]](#3).  
+According to the definition, wireframes are not bound to any single medium, but can be created using special programs, plain html or with pen and paper ([[4]](#4), [[5]](#5)). In the case of Appollon, a dedicated Program, [Figma](https://www.figma.com/), was used to create the wireframes and prototypes.  
 
+To start developing the wireframes it is important to know which pages are needed in the application, this has become obvious while developing the information architecture. In the following the wireframing process will be discussed for each page in the order they were developed in.
 
+### Login Page
+The login page is the first thing a new user sees when accessing the application, therefore it should provide a good first impression. To achieve this, some best practices are to keep the page as simple as possible and use clear branding [[6]](#6). The actual login dialogue will be handled by Spotify, additionally it was decided that there should also be options to view the code, access an about page and preview the app with an example account.  
+Here are the two wireframes created for the page:  
+![[images/wireframe_login.png]]  
+The name of the app is placed in a box at the top of the page and bold, to create a sense of visual hierarchy and provide clear branding. Beneath that is a short description of the app with the four options the user has on this page presented below. Both wireframes also incorporate space for an image. It is also important to note, that the option to connect the users account to Spotify, which is the most important action on this page, is very prominent on top of the other options in both designs.
+
+### Home Page
 
 ## possible references
 
@@ -41,11 +49,10 @@ Information Architecture
 - https://link.springer.com/article/10.1007/s12008-020-00697-2
 - https://www.browserstack.com/guide/importance-of-information-architecture
 
-Wireframing
-- https://www.experienceux.co.uk/faqs/what-is-wireframing/
-- https://www.interaction-design.org/literature/topics/wireframing#:~:text=Wireframing%20is%20a%20process%20where,user%2Dfocused%20prototypes%20and%20products.
-
 ## References
-<a id="1">[1]</a> Jan Detand et. al 2010 [The role of prototyping in product development](https://www.researchgate.net/publication/240045178_The_role_of_prototyping_in_product_development)  
-<a id="2">[2]</a> Carfagni, M., Fiorineschi, L., Furferi, R. _et al._ [Usefulness of prototypes in conceptual design: students’ view. _Int J Interact Des Manuf_ **14**, 1305–1319 (2020)](https://link.springer.com/article/10.1007/s12008-020-00697-2).  
-<a id="3">[3]</a> Jaye Hannah 2023 [What exactly is wireframing? A comprehensive guide](https://careerfoundry.com/en/blog/ux-design/what-is-a-wireframe-guide/)  
+<a id="1">[1]</a> Jan Detand et. al 2010 [The role of prototyping in product development](https://www.researchgate.net/publication/240045178_The_role_of_prototyping_in_product_development)  accessed on 24.07.2023  
+<a id="2">[2]</a> Carfagni, M., Fiorineschi, L., Furferi, R. _et al._ [Usefulness of prototypes in conceptual design: students’ view. _Int J Interact Des Manuf_ **14**, 1305–1319 (2020)](https://link.springer.com/article/10.1007/s12008-020-00697-2) accessed on 24.07.2023  
+<a id="3">[3]</a> Jaye Hannah 2023 [What exactly is wireframing? A comprehensive guide](https://careerfoundry.com/en/blog/ux-design/what-is-a-wireframe-guide/) accessed on 24.07.2023  
+<a id="#4">[4]</a> experienceux [what is wireframing](https://www.experienceux.co.uk/faqs/what-is-wireframing/) accessed on 25.07.2023  
+<a id="5">[5]</a> interaction design foundation [what is wireframing](https://www.interaction-design.org/literature/topics/wireframing#:~:text=Wireframing%20is%20a%20process%20where,user%2Dfocused%20prototypes%20and%20products) accessed on 25.07.2023  
+<a id="6">[6]</a> Jamie Juviler 2022 [8 Login Screen Best Practices for your website or app](https://blog.hubspot.com/website/login-screen) accessed on 25.07.2023  

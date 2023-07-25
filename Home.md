@@ -15,7 +15,7 @@ Currently the following features are implemented:
 The following will be implemented in the near future:
 - View your personal stats from a specified time span
 
-There are more things that need implementation before the app can move on from pre-release stage, these will be discussed in the [conclusion](Conclusion).
+There are more things that need implementation before the app can move on from pre-release stage, these will be discussed in the [conclusion](conclusion).
 
 ## Scope of the University Project
 The Project took place over the span of approximately 4 months, therefore the focus was not on creating a finished product. Instead the task was pretty open and let the students choose in which aspects of the project they wanted to invest more time.  
