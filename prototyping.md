@@ -23,7 +23,8 @@ There is already a hierarchy apparent here. "Personal Statistics", "Playlist Sta
 Due to the nature of the information architecture the navigation is pretty simple to conceptualize each of the categories will be its own page.  
 ![[images/Pasted image 20230725143705.png]]  
 The pages are, in order: home, personal statistics, playlist overview and history.  
-from the playlist overview page it will be possible to select the different playlists to analyze. 
+from the playlist overview page it will be possible to select the different playlists to analyze.  
+As shown above the currently selected page will be highlighted by being moved up and having a circle around it.
 
 ## Wireframing
 Wireframing is another very important step in UX Design [[3]](#3). This process describes the creation of wireframes, which are simple concepts of the different pages of an app, that focus on structure and functionality opposed to the final design and details like colors [[3]](#3).  
@@ -38,6 +39,12 @@ Here are the two wireframes created for the page:
 The name of the app is placed in a box at the top of the page and bold, to create a sense of visual hierarchy and provide clear branding. Beneath that is a short description of the app with the four options the user has on this page presented below. Both wireframes also incorporate space for an image. It is also important to note, that the option to connect the users account to Spotify, which is the most important action on this page, is very prominent on top of the other options in both designs.
 
 ### Home Page
+This is the page users will land on either after logging in or after opening the site, if they have already locked in previously. Therefore this page should aim to provide the user with an overview over the most important data and quick access to important features _CITATION NEEDED_.
+These are the three different wireframes for the homepage:  
+![[images/wireframe_homepage.png]]  
+All pages employ the navbar, discussed above, there is also a header with the apps logo, which has not yet been developed in stage of the prototyping process and an icon to open a dropdown with less important interactions, namely logout and the about page. This follows the concept discovered in this article [[7]](#7) (subsection 5) which describes, that the important actions, in this case the navigation, should be easily accessible while using the app one handed. In contrast the less important / destructive actions, for example logout, should be placed in the zone that is hard to reach with a thumb, so they are not accidently pressed [[7]](#7).  
+The major difference between the three pages is the proportion between images and actual data. The first page is completely focused on data and quick-links, providing an overview over the users top genres and quick access to top songs as well as playlists.  
+However this might feel too cluttered, therefore the other two approaches try to add whitespace and images. This makes it possible to easily decide on a layout by comparing the existing wireframes. 
 
 ## possible references
 
@@ -59,3 +66,4 @@ Information Architecture
 <a id="#4">[4]</a> experienceux [what is wireframing](https://www.experienceux.co.uk/faqs/what-is-wireframing/) accessed on 25.07.2023  
 <a id="5">[5]</a> interaction design foundation [what is wireframing](https://www.interaction-design.org/literature/topics/wireframing#:~:text=Wireframing%20is%20a%20process%20where,user%2Dfocused%20prototypes%20and%20products) accessed on 25.07.2023  
 <a id="6">[6]</a> Jamie Juviler 2022 [8 Login Screen Best Practices for your website or app](https://blog.hubspot.com/website/login-screen) accessed on 25.07.2023  
+<a id="7">[7]</a> Palak Sanghani 2023 [15 mobile app design best practices](https://www.thoughtspot.com/data-trends/best-practices/mobile-app-design-best-practices) accessed on 25.07.2023  
