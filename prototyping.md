@@ -20,7 +20,10 @@ Furthermore a login page, a home page and a loading screen would be needed.
 There is already a hierarchy apparent here. "Personal Statistics", "Playlist Statistics" and "Listening History" are the most general categories the features can be grouped in. 
 
 ## Navigation
-Due to the nature of the information architecture the navigation is pretty simple to conceptualize each of the categories will be its own page.
+Due to the nature of the information architecture the navigation is pretty simple to conceptualize each of the categories will be its own page.  
+![[images/Pasted image 20230725143705.png]]  
+The pages are, in order: home, personal statistics, playlist overview and history.  
+from the playlist overview page it will be possible to select the different playlists to analyze. 
 
 ## Wireframing
 Wireframing is another very important step in UX Design [[3]](#3). This process describes the creation of wireframes, which are simple concepts of the different pages of an app, that focus on structure and functionality opposed to the final design and details like colors [[3]](#3).  
