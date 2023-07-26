@@ -46,6 +46,60 @@ All pages employ the navbar, discussed above, there is also a header with the ap
 The major difference between the three pages is the proportion between images and actual data. The first page is completely focused on data and quick-links, providing an overview over the users top genres and quick access to top songs as well as playlists.  
 However this might feel too cluttered, therefore the other two approaches try to add whitespace and images. This makes it possible to easily decide on a layout by comparing the existing wireframes. 
 
+### Personal history
+This page represents a feature, that will not be implemented in the scope of the university project. There is a wireframe for it, but it is not very detailed and will not be discussed further.  
+![](images/wireframe_history.png)
+### Analyze Playlist - Overview
+On this page the user will get an overview of his playlists. They can then click a playlist to get to a detailed analysis. 
+![](images/wireframe_playlist_overview.png)
+Because of the fact, that users have an unknown number of playlists a simple list is the best choice to present them _CITATION NEEDED_. It can be extended any number of times to fit the users amount of playlists. The two designs above also include a few details about the playlists, such as the title, the amount of songs in it and the creator. The only difference in design is the placement of the playlist cover. In the first design the cover is inside of the box symbolizing a playlist, this looks very static, especially compared to the second design in which the covers are offset and the boxes smaller, making for a more open and dynamic feel _CITATION NEEDED_.
+
+### Personal statistics
+The personal statistics page is meant to display statistics describing the users recent listening activities on Spotify. The design of this page should be data focused and easy to understand. 
+![](images/wireframe_stats_page.png)
+This wireframe shows the users favorite genres and artists as easy to comprehend pie charts and uses a bar chart to give an overview of the listening activity form the last week.  
+Furthermore the average audio features of the top songs are displayed as boxplot diagrams. This was decided to be the the way audio features should be visualized on the site. A more detailed explanation of these plots, why they were chosen and how they are implemented can be found [here](visualisation/boxplot).
+
+### Analyze Playlist - Details
+This is the page detailing statistics of a specific playlist, it is reached by clicking on a playlist on the overview page. The wireframe looks as follows:
+![](images/wireframe_analyse_playlist.png)
+At the top of the page there is a section describing which playlist is being viewed. Below that is are two pie charts showing the artists and associated with the playlist. The last component of this page is detailing the audio features of the songs in the playlist. This is done using the same boxplots that are present on the personal statistics page which has the effect that the user can better compare the average audio features of his top songs and playlists. The fact that they are in the same format enables this _CITATION NEEDED_.
+
+## Prototypes
+The next stage in the development progress is the creation of high fidelity prototypes with respect to colors and definitive layout decisions _CITATION NEEDED_. This is also achieved in Figma by using the wireframes as a basis and adding color, icons and actual images. For Appollon, two high fidelity prototypes were created with different colors and wireframes for some of the pages to make a direct comparison possible.
+
+### First Design
+The goal of this design is a light, modern look. This is already present in the wireframe with the rounded corners and layout decisions but it is necessary to chose the colors to fit this aesthetic _CITATION NEEDED_.
+
+#### Colors
+The first design focuses on a light color scheme with pastel accents. Violet serves as a primary color with a greyish blue being the secondary color. the background is white. This is the color palette created for the design, with many pastel colors fitting the scheme, the actual design only utilizes a few of these, but it is good to have several colors that can be used for messages an such _CITATION NEEDED_. 
+![](images/first_design_colors.png)
+
+#### Prototype
+The prototype using these colors looks like this, an interactive version can be found [here](https://www.figma.com/proto/4vLbYgGMmYkaR9V2ubhHF7/Untitled?page-id=32%3A2&type=design&node-id=49-575&viewport=1015%2C217%2C0.33&t=RGAPErDWaHv070zd-1&scaling=min-zoom&starting-point-node-id=49%3A575&mode=design).
+![](images/first_design_prototype.png)
+The colors violet, white and blueish gray were chosen because of the contrast between white and violet. Blueish gray can serve as a great secondary color here, because there is enough contrast between violet and also white and it fits the color scheme nicely.  
+The two images on the first and second page are free images from [pexels](pexels.com), their licensing states, that these images can be used without any restrictions.
+
+### Second Design
+In contrast to the first design this prototype aims to follow the current notion of dark color themes _CITATION NEEDED_. It also utilizes a different login page and there were some changes made to the homepage.
+
+#### Colors
+As mentioned above this design uses a darker color as the background, which means, that the primary and secondary colors have to be light enough to create a high contrast.
+![](images/second_design_colors.png)
+The background is a linear gradient starting at a dark blue and getting lighter. The primary color is a pink with the secondary color being a dark red. The shades between these two colors are used in the graphs.
+
+#### Prototype
+There is no interactive version of this prototype.
+![](images/second_design_prototype.png)
+Because it was decided, that this design would be implemented it also includes a loading page.  
+Another important difference to the first design is the homepage, which now includes the users Spotify profile picture instead of a stock image. Because of this the layout had to be changed, as the profile picture is perfectly square and would not have fit with the layouts from the wireframing stage.
+
+## Conclusion
+The prototyping process is a very important part of the overall development of any application or website and it definitely made the actual implementation of Appollon much easier.  
+It helped to decide on layouts, colors and even before that, was very important to decide on the features of the site as a whole.
+
+
 ## possible references
 
 Prototyping
