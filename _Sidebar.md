@@ -1,0 +1,13 @@
+- [introduction](home)
+- [market analysis](marketAnalysis)
+- [prototyping](prototyping)
+- [workflow](workflow)
+- ### Development
+	- [frameworks and tools](techStack)
+	- [database](database)
+	- [next.js Features](nextjs)
+- ### Data Visualization
+	- [boxplot visualization](boxplot)
+	- [other graphs](other graphs)
+- [deployment](deployment)
+- [conclusion](conclusion)
