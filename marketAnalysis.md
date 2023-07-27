@@ -1,6 +1,6 @@
 ### Targeted Audience
 
-Our project generally revolves around Spotify users. The type of person can depend on whether they simply want to share their statistics with friends and family or actually are interested in getting an in-depth insight into their listening behavior, like genres/artists or more specific: a breakdown of their playlists audio features. 
+The project generally revolves around Spotify users. The type of person can depend on whether they simply want to share their statistics with friends and family or actually are interested in getting an in-depth insight into their listening behavior, like genres/artists or more specific: a breakdown of their playlists audio features. The age of most spotify users ranges from 18 to 34 with 55% back in March 2018 in USA [[5]](#5)
 
 ### What's the demand for it?
 
@@ -47,3 +47,7 @@ Sprout Blog by Katie Woods
 <a id="4">[4]<a/>
 Stats for Spotify Images
 [Link](https://www.statsforspotify.com/)
+<a id="4">[4]<a/>
+User Statistics Age Spotify
+[Spotify users by age in the U.S. 2018 | Statista](https://www.statista.com/statistics/475821/spotify-users-age-usa/)
+

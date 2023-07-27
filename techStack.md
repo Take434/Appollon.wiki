@@ -1,9 +1,16 @@
-The project involves the following frameworks:
+Many frameworks are used in Appollon to increase developer productivity and user experience.
+The Project involves the following frameworks:
 1. Tailwind
-	Tailwind is our main styling framework. It provides classes similar to bootstrap with the difference that each class usually only applies 1 css property. This enables really specific styling options without having to write any custom css ourselves. Ever since we found this framework, we loved it and despised Bootstrap. 
+	Tailwind is the main styling framework. It provides classes similar to bootstrap with the difference that each class usually only applies one CSS property. This enables really specific styling options without having to write any custom CSS ourselves. Out of the box, features like pseudo-classes supporting events or typing arbitrary values, are included within tailwind. Furthermore it assists in using responsive designing [[1]](#1).
 2. Zod
-	Zod is used to provide typesafety. It essentially checks if a certain object, for example one that comes from the Spotify API, is of another type and prints detailed erros if thats not the case. It offers many options for nullable properties or special enums and simply helps that there is no wrong types within your application.
+	Zod is used to provide type safety. It essentially checks if a certain object, for example one that comes from the Spotify API, is of another type and prints detailed errors if that's not the case. It offers many options for nullable properties or special enums and simply helps that there is no wrong types within your application.
 3. Prisma
-	Prisma is the main database framework. The decision to employ Prisma came from its ease of use and developer-friendly features. It comes with auto-generated typescript types and uses smart queries to increase performance. There is 1 problem with it though, which is that you can't create many entities at once that have nested objects. More on that later.
+	Prisma is the main database framework. The decision to employ Prisma came from its ease of use and developer-friendly features. It comes with auto-generated typescript types and uses smart queries to increase performance. There is one problem with it though, which is that you can't create many entities at once that have nested objects. More on that later.
 4. Nextjs
-	Nextjs is the biggest framework. Its necessary for the communication between back- and frontend. It also delivers 
+	Nextjs is the biggest framework. Its necessary for the communication between back- and frontend. Its main focus lies in the performance optimization and the directory-based routing. It provides server-actions, which gives an easy option for requests to the server, which will be talked about more later on. It's based on the React library and makes use of its behavior.
+
+## References
+<a id="1">[1]</a> Tailwind Documentation [Link](https://tailwindcss.com/docs/) accessed on 23.07.2023
+<a id="2">[2]</a> yousufhasan [Problem with creating many nested objects](https://github.com/prisma/prisma/issues/5455) accessed on 23.07.2023
+<a id="3">[3]</a>
+<a id="4">[4]</a>
