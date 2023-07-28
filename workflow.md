@@ -45,7 +45,8 @@ In the case of Appollon a GitHub Action was configured to run every time somethi
 Furthermore there are branch protection rules in place to make sure nothing can be pushed on the main branch directly.  This means, that any changes have to be approved through a pull request before being merged into the main branch.  
 A pull request is a way to "tell others about changes you've pushed to a branch" [[9]](#9). These changes are requested to be merged into another branch after review from another collaborator.
 It is also possible to add more requirements that have to be met before a pull request can be accepted [[10]](#10).  
-In Appollon the code linter is run when a pull request is created and it has to succeed without any errors before the request can be approved and merged.
+
+In Appollon the code linter is run when a pull request is created and it has to succeed without any errors before the request can be approved and merged. This ensures, that the code on the main branch is always up to the standards set in the linter, thus creating a higher code quality.
 
 ## Resources
 <a id="1">[1]</a> Vishal Pallerla 2022 [Why You Should Invest In Developer Workflow Optimization](https://www.devzero.io/blog/why-you-should-invest-in-developer-workflow-optimization) accessed 26.07.2023  
