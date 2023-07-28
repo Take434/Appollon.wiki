@@ -134,12 +134,10 @@ const parsedData = savedTracks.safeParse(savedTracksArray);
 Reference https://www.ibm.com/topics/api
 
 ## References
-<a id="1">[1]<a/>
-the extended quota mode offers the application higher rate limits. It also removes the user limit and disables the allow list in development mode.
-More on this can be read in the [Quota Modes Docs](https://developer.spotify.com/documentation/web-api/concepts/quota-modes)  
-<a id="2">[2]<a/> Spotify Web API Docs [API Calls](https://developer.spotify.com/documentation/web-api/concepts/api-calls)  
-<a id="3">[3]<a/> Spotify Web API Docs [Overview](https://developer.spotify.com/documentation/web-api)  
-<a id="4">[4]<a/> Spotify Web API Docs [Scopes](https://developer.spotify.com/documentation/web-api/concepts/scopes)  
-<a id="5">[5]<a/> Spotify Web API Docs [Rate Limits](https://developer.spotify.com/documentation/web-api/concepts/rate-limits)  
-<a id="6">[6]<a/> Spotify Web API Docs [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)
+<a id="1">[1]<a/> Spotify Docs [Quota Modes](https://developer.spotify.com/documentation/web-api/concepts/quota-modes)  
+<a id="2">[2]<a/> Spotify Docs [API Calls](https://developer.spotify.com/documentation/web-api/concepts/api-calls)  
+<a id="3">[3]<a/> Spotify Docs [Overview](https://developer.spotify.com/documentation/web-api)  
+<a id="4">[4]<a/> Spotify Docs [Scopes](https://developer.spotify.com/documentation/web-api/concepts/scopes)  
+<a id="5">[5]<a/> Spotify Docs [Rate Limits](https://developer.spotify.com/documentation/web-api/concepts/rate-limits)  
+<a id="6">[6]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)
 
