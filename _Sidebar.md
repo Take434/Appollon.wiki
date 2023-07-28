@@ -1,17 +1,23 @@
 # Appollon Wiki
-### [introduction](home)
-### [market analysis](marketAnalysis)
+### [Introduction](home)
+### [Market analysis](marketAnalysis)
 ## Prototyping
-- ### [overview](prototyping)
-- ### [wireframing](wireframing)
-- ### [prototypes](prototypes)
-### [workflow](workflow)
+### [Overview](prototyping)
+### [Wireframing](wireframing)
+### [Prototypes](prototypes)
+## Workflow
+### [Overview](workflow)
 ## Development
-- ### [frameworks and tools](techStack)
-- ### [database](database)
-- ### [next.js Features](nextjs)
+### [Frameworks and tools](techStack)
+### [Database](database)
+### [Next.js Features](nextjs)
+## Spotify
+### [Login Process](login)
+### [API Endpoints](spotifyApi)
 ## Data Visualization
-- ### [boxplot visualization](boxplot)
-- ### [other graphs](other_graphs)
-### [deployment](deployment)
-### [conclusion](conclusion)
+### [boxplot visualization](boxplot)
+### [other graphs](other_graphs)
+## Deployment
+### [Overview](deployment)
+## Conclusion
+### [Summary](conclusion)

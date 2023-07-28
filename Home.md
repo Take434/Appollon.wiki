@@ -1,5 +1,5 @@
-![](images/AppollonLogo.svg)
-(Appollon Logo, created by Tim)
+![](images/AppollonLogo.svg)  
+_Appollon Logo, created by Tim_
 
 ---
 This wiki aims to explain Appollon, a project which was developed in the context of a course at the university.

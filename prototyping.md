@@ -32,7 +32,7 @@ As shown above the currently selected page will be highlighted by being moved up
 The wireframing part of the prototyping process has its own wiki page, read more about it [here](wireframing).
 
 ## Prototypes
-The actual prototypes for Appollon can also be found on a [separate page](prototypes).
+The actual prototypes for Appollon can be found [on this wiki page](prototypes).
 
 ## Conclusion
 The prototyping process is a very important part of the overall development of any application or website and it definitely made the actual implementation of Appollon much easier.  
