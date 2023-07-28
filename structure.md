@@ -31,7 +31,7 @@
 	- Setup (Tim)
 	- Model (Jonas)
 - [Nextjs Server Actions](next/serverActions) (Tim)
-- [Boxplot visualization](visualisation/boxplot) (Tim)
+- [Boxplot visualization](boxplot.md) (Tim)
 - [Other Graphs](visualization/graphs) (Tim)
 - [Deployment](deployment) (Tim)
 	- Azure static Web App (didnt work)
