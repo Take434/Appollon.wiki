@@ -9,7 +9,7 @@ Requesting a Spotify endpoint returns 1 of 4 specific status codes [[2]](#2):
 - 403: Forbidden - a successful request was sent, but the server refused to fulfill it 
 - 429: Too Many Requests - the app sent too many requests to the API
 
-Spotifys API implements a rate limit, limiting the amount of requests you can make in a 30 seconds time window. The exact number of allowed requests are not officially shared, but the API will start returning the 429 status code after too many requests. This has the consequence of not being able to retrieve any more data from the API for a maximum of 30 seconds. These rate limits also differ for Applications in development mode and those who applied for [extended quota mode](#1), with ones in development mode having lower rate limits [[5]](#5).
+Spotifys API implements a rate limit, limiting the amount of requests you can make in a 30 seconds time window. The exact number of allowed requests are not officially shared, but the API will start returning the 429 status code after too many requests. This has the consequence of not being able to retrieve any more data from the API for a maximum of 30 seconds. These rate limits also differ for Applications in development mode and those who applied for extended quota mode [[1]](#1), with ones in development mode having lower rate limits [[5]](#5).
 
 The Spotify API implements paged requests. What this means, is, that most requests, that returns any number of items, require two parameters.  
 The first one is the *offset*, which tells the API how many items should be skipped.
