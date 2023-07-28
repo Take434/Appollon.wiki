@@ -1,10 +1,15 @@
-
-
-TODO: Rate limit 429
-
 ### General
 The Spotify API has many different endpoints providing you with unique data. These range from general data about available genres to querying public playlists or getting recommendations or even user-specific data about their profile and playlists. Besides get methods, Spotify allows certain post-/put- and delete methods. These perform actions such as removing/adding tracks to playlists or following/unfollowing artists.  
-An important notice is, that some of these endpoints require different scopes. These scopes are essentially permissions that the user has to give the app to perform certain actions in behalf of them. For example, to get the liked songs of a user, the app needs the "user-library-read" scope to query the endpoint successfully. 
+
+It is important to know, that some of these endpoints require different scopes. These scopes are essentially permissions that the user has to give the app to perform certain actions in behalf of them. For example, to get the liked songs of a user, the app needs the "user-library-read" scope to query the endpoint successfully.  
+
+Requesting a Spotify endpoint returns 1 of 4 specific status codes:
+- 200: OK - a successful request, the results will be returned
+- 401: Unauthorized - the request either did not include user authorization or it included invalid ones
+- 403: Forbidden - a successful request was sent, but the server refused to fulfill it 
+- 429: Too Many Requests - the app sent too many requests to the API
+
+Spotifys API implements a rate limit, limiting the amount of requests you can make in a 30 seconds time window. The exact number of allowed requests are not officially shared, but the API will start returning the 429 status code after too many requests. This has the consequence of not being able to retrieve any more data from the API for a maximum of 30 seconds. These rate limits also differ for Applications in development mode and those who applied for [[extended quota mode]](#1), with ones in development mode having lower rate limits.
 
 ### Endpoints
 Now for the actual Endpoints. In our application we have 6 main endpoints, which we query, to gain the data.  
@@ -18,7 +23,7 @@ All of these endpoints can be seen and tested with your own data on the official
 
 
 ### API Requests in the Application
-Now about the coding part. The process of querying data from the API will be explained through the function, responsible for retrieving the liked songs by a user.
+The process of querying data from the API will be explained by the *getSavedTracks* function. It is responsible for retrieving the liked songs for a user.
 Within the function *getSavedTracks* the first thing to be checked, is, if there is a valid token. This token is required to authorize in each API request. This is done in the following way:
 ```typescript
 const token = cookies().get("token")?.value;
@@ -117,4 +122,7 @@ const parsedData = savedTracks.safeParse(savedTracksArray);
 <a id="api">API</a> Application Interface  
 Reference https://www.ibm.com/topics/api
 
-(Playlists/audio features/artists/tracks/playlistItems/me)
+## References
+<a id="1">[1]<a/>
+the extended quota mode offers the application higher rate limits. It also removes the user limit and disables the allow list in development mode.
+More on this can be read in the [Quota Modes Docs](https://developer.spotify.com/documentation/web-api/concepts/quota-modes)
