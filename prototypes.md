@@ -5,13 +5,13 @@ The goal of this design is a light, modern look. This is already present in the 
 
 #### Colors
 The first design focuses on a light color scheme with pastel accents. Violet serves as a primary color with a greyish blue being the secondary color. the background is white. This is the color palette created for the design, with many pastel colors fitting the scheme, the actual design only utilizes a few of these, but it is good to have several colors that can be used for messages an such _CITATION NEEDED_. 
-![](images/first_design_colors.png)
-(color palette first design, screenshot)  
+![](images/first_design_colors.png)  
+_screenshot of color palette for first design_  
 
 #### Prototype
 The prototype using these colors looks like this, an interactive version can be found [here](https://www.figma.com/proto/4vLbYgGMmYkaR9V2ubhHF7/Untitled?page-id=32%3A2&type=design&node-id=49-575&viewport=1015%2C217%2C0.33&t=RGAPErDWaHv070zd-1&scaling=min-zoom&starting-point-node-id=49%3A575&mode=design).
-![](images/first_design_prototype.png)
-(first design, screenshot)  
+![](images/first_design_prototype.png)  
+_screenshot of first design_  
 The colors violet, white and blueish gray were chosen because of the contrast between white and violet. Blueish gray can serve as a great secondary color here, because there is enough contrast between violet and also white and it fits the color scheme nicely.  
 The two images on the first and second page are free images from [pexels](https://pexels.com), their [licensing](https://www.pexels.com/license/) states, that these images can be used without any restrictions.
 
@@ -20,14 +20,14 @@ In contrast to the first design this prototype aims to follow the current notion
 
 #### Colors
 As mentioned above this design uses a darker color as the background, which means, that the primary and secondary colors have to be light enough to create a high contrast.
-![](images/second_design_colors.png)
-(color palette second design, screenshot)  
+![](images/second_design_colors.png)  
+_screenshot of color palette for second design_  
 The background is a linear gradient starting at a dark blue and getting lighter. The primary color is a pink with the secondary color being a dark red. The shades between these two colors are used in the graphs.
 
 #### Prototype
 There is no interactive version of this prototype.
-![](images/second_design_prototype.png)
-(second design, screenshot)  
+![](images/second_design_prototype.png)  
+_screenshot of second design_  
 Because it was decided, that this design would be implemented it also includes a loading page.  
 Another important difference to the first design is the homepage, which now includes the users Spotify profile picture instead of a stock image. Because of this the layout had to be changed, as the profile picture is perfectly square and would not have fit with the layouts from the wireframing stage.
 
