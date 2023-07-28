@@ -1,12 +1,12 @@
 ### Targeted Audience
 
-The project generally revolves around Spotify users. The type of person can depend on whether they simply want to share their statistics with friends and family or actually are interested in getting an in-depth insight into their listening behavior, like genres/artists or more specific: a breakdown of their playlists audio features. The age of most spotify users ranges from 18 to 34 with 55% back in March 2018 in USA [[5]](#5)
+The project generally revolves around Spotify users. The type of person can depend on whether they simply want to share their statistics with friends and family or are actually interested in getting an in-depth insight into their listening behavior, like genres/artists or more specific: a breakdown of their playlists audio features. The age of most Spotify users ranges from 18 to 34 with 55% back in March 2018 in USA [[5]](#5)
 
 ### What's the demand for it?
 
 Spotify is the largest music streaming service in the world with a total of 515 million monthly active users at the start of 2023. This number consists of 210 million premium subscriptions and 305 million free accounts [[1]](#1). Adding onto this, is Spotifys steady increase in monthly active users across the past 8 years [[2]](#2).
 
-Furthermore Spotify has a system called "Spotify Wrapped", which is a highlight of the users activity on Spotify at the end of the year. This feature contains statistics about your most streamed tracks, favorite artists and popular playlists, supported by listening time. It also gives insights about unique tracks or genres, that u listened to.  Spotify Wrapped is a highly supported system by its users with more than 400 million social media posts featuring it in the first 3 days of its release last year, as described in a Sprout Blog [[3]](#3).
+Furthermore Spotify has a system called "Spotify Wrapped", which is a highlight of the users activity on Spotify at the end of the year. This feature contains statistics about your most streamed tracks, favorite artists and popular playlists, supported by listening time. It also gives insights about unique tracks or genres, that you listened to [[6]](#6).  Spotify Wrapped is a highly supported system by its users with more than 400 million social media posts featuring it in the first 3 days of its release last year, as described in a Sprout Blog [[3]](#3).
 
 ### Competition
 
@@ -47,7 +47,9 @@ Sprout Blog by Katie Woods
 <a id="4">[4]<a/>
 Stats for Spotify Images
 [Link](https://www.statsforspotify.com/)
-<a id="4">[4]<a/>
+<a id="5">[5]<a/>
 User Statistics Age Spotify
 [Spotify users by age in the U.S. 2018 | Statista](https://www.statista.com/statistics/475821/spotify-users-age-usa/)
-
+<a id="6">[6]<a/>
+Spotify about
+[Spotify Wrapped](https://newsroom.spotify.com/2022-wrapped/)
