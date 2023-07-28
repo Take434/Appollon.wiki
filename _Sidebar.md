@@ -15,8 +15,7 @@
 ### [Login Process](login)
 ### [API Endpoints](spotifyApi)
 ## Data Visualization
-### [boxplot visualization](boxplot)
-### [other graphs](other_graphs)
+### [Boxplots](boxplot)
 ## Deployment
 ### [Overview](deployment)
 ## Conclusion
