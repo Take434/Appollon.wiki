@@ -10,7 +10,6 @@
 ## Development
 ### [Frameworks and tools](techStack)
 ### [Database](database)
-### [Next.js Features](nextjs)
 ## Spotify
 ### [Login Process](login)
 ### [API Endpoints](spotifyApi)

@@ -33,7 +33,7 @@ After a user has logged in through the OAuth authorization flow described above,
 The access token is set as a cookie for the user, providing an easy way to identify which user is making requests to the server. If Spotify responds with the HTTP Status Code 401 this indicates, that the access token has expired [[4]](#4). In that case the refresh token is retrieved from the database and used to request a new access token which is then updated in the cookies and database.
 
 ## References
-<a id="1">[1]</a> D. Hardt, Ed. 2012 [The OAuth 2.0 Authorization Framework](https://datatracker.ietf.org/doc/html/rfc6749) accessed 28.07.2023
-<a id="2">[2]</a> Spotify Docs [Authorization](https://developer.spotify.com/documentation/web-api/concepts/authorization) accessed 28.07.2023
-<a id="3">[3]</a> Spotify Docs [Authorization Code Flow](https://developer.spotify.com/documentation/web-api/tutorials/code-flow) accessed 28.07.2023
-<a id="4">[4]</a> Spotify Web API Reference [Get Current User's Profile](https://developer.spotify.com/documentation/web-api/reference/get-current-users-profile) accessed 28.07.2023
+<a id="1">[1]</a> D. Hardt, Ed. 2012 [The OAuth 2.0 Authorization Framework](https://datatracker.ietf.org/doc/html/rfc6749) accessed 28.07.2023  
+<a id="2">[2]</a> Spotify Docs [Authorization](https://developer.spotify.com/documentation/web-api/concepts/authorization) accessed 28.07.2023  
+<a id="3">[3]</a> Spotify Docs [Authorization Code Flow](https://developer.spotify.com/documentation/web-api/tutorials/code-flow) accessed 28.07.2023  
+<a id="4">[4]</a> Spotify Web API Reference [Get Current User's Profile](https://developer.spotify.com/documentation/web-api/reference/get-current-users-profile) accessed 28.07.2023  
