@@ -1,4 +1,4 @@
-Appollon is dependent on a users Spotify account, all data used by the app is supplied by Spotify. This necessitates a login into the users Spotify account through the app. In order to achieve this, Spotify implements the OAuth 2.0 authorization framework [[2]](#2)[[#1]](#1), which specifies how third party applications should obtain limited access to an HTTP service on the behalf of the resource owner [[1]](#1).  
+Appollon is dependent on a users Spotify account, all data used by the app is supplied by Spotify. This necessitates a login into the users Spotify account through the app. In order to achieve this, Spotify implements the OAuth 2.0 authorization framework [[2]](#2)[[1]](#1), which specifies how third party applications should obtain limited access to an HTTP service on the behalf of the resource owner [[1]](#1).  
 
 ## OAuth 2.0
 The detailed specifications of the OAuth 2.0 authorization framework can be found in the request for comment [[1]](#1), the following aims to give a general overview of the login process.  
