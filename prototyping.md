@@ -2,7 +2,8 @@ J. Detand, R. Bastiaens, B. Grimonprez and O. Rysman describe prototyping as any
 
 ## Functionalities
 To start developing an app it is necessary to have a clear idea of the wanted functionalities _CITATION NEEDED_ Therefore the first step is to brainstorm different features that should be implemented in Appollon. This was done together and simply written down as a short list. The asterisks indicate which features should have priority. 
-![](images/AppollonFeatureList.png)  
+![](images/AppollonFeatureList.png)
+(planned features, screenshot)  
 During this step it is import to keep the [Spotify API](spotifyApi) in mind, because it provides the data. It is not possible to implement any features, if the API does not offer the needed data. 
 
 ## Information architecture
@@ -22,6 +23,7 @@ There is already a hierarchy apparent here. "Personal Statistics", "Playlist Sta
 ## Navigation
 Due to the nature of the information architecture the navigation is pretty simple to conceptualize each of the categories will be its own page.  
 ![](images/wireframe_navbar.png)  
+(wireframe for the nav-bar, screenshot)  
 The pages are, in order: home, personal statistics, playlist overview and history.  
 from the playlist overview page it will be possible to select the different playlists to analyze.  
 As shown above the currently selected page will be highlighted by being moved up and having a circle around it.
@@ -51,6 +53,7 @@ Information Architecture
 - https://www.browserstack.com/guide/importance-of-information-architecture
 
 ## References
+All images on this page are screenshots of our own work.
 <a id="1">[1]</a> Jan Detand et. al 2010 [The role of prototyping in product development](https://www.researchgate.net/publication/240045178_The_role_of_prototyping_in_product_development)  accessed on 24.07.2023  
 <a id="2">[2]</a> Carfagni, M., Fiorineschi, L., Furferi, R. _et al._ [Usefulness of prototypes in conceptual design: students’ view. _Int J Interact Des Manuf_ **14**, 1305–1319 (2020)](https://link.springer.com/article/10.1007/s12008-020-00697-2) accessed on 24.07.2023  
 

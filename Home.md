@@ -1,6 +1,7 @@
 ![](images/AppollonLogo.svg)
----
+(Appollon Logo, created by Tim)
 
+---
 This wiki aims to explain Appollon, a project which was developed in the context of a course at the university.
 It will give an overview over the project, explain for whom the website was developed, discuss the prototyping / design choices and explain some of the more interesting technical details.
 
