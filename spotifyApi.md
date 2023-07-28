@@ -2,10 +2,11 @@
 
 TODO: Rate limit 429
 
-## Endpoints
+### General
+The Spotify API has many different endpoints providing you with unique data. These range from general data about available genres to querying public playlists or getting recommendations or even user-specific data about their profile and playlists. Besides get methods, Spotify allows certain post-/put- and delete methods. These perform actions such as removing/adding tracks to playlists or following/unfollowing artists.  
+An important notice is, that some of these endpoints require different scopes. These scopes are essentially permissions that the user has to give the app to perform certain actions in behalf of them. For example, to get the liked songs of a user, the app needs the "user-library-read" scope to query the endpoint successfully. 
 
-The Spotify API has many different endpoints providing you with unique data. These range from general data about available genres to querying public playlists or getting recommendations or even user-specific data about their profile and playlists. Besides get methods, Spotify allows certain post-/put- and delete methods. These perform actions such as removing/adding tracks to playlists or following/unfollowing artists. An important notice is, that some of these endpoints require different scopes. These scopes are essentially permissions that the user has to give the app to perform certain actions in behalf of them. For example, to get the liked songs of a user, the app needs the "user-library-read" scope to query the endpoint successfully. 
-
+### Endpoints
 Now for the actual Endpoints. In our application we have 6 main endpoints, which we query, to gain the data.  
 First one being the "/me" endpoint. This one provides us the general information about the user, like their name and their profile picture. This one is queried right at the start, after the login process finished.  
 An important concept to understand for the next endpoints is, that most endpoints require a body with a limit and an offset. These values are used to only return a specific amount of data, since playlists can contain only a couple or even multiple thousands of songs. The default limit is either 50 or 100 per request. More of this will be discussed once we start to talk about an endpoint in-depth.  
@@ -15,8 +16,10 @@ The fifth is the "/me/tracks" endpoint. This one returns the liked songs of a us
 Last but not least, the "/audio-features" endpoint. This one expects an array of trackIds and returns their corresponding audio features. These include information such as beats per minute, tempo or danceability.  
 All of these endpoints can be seen and tested with your own data on the official [Spotify Web API](https://developer.spotify.com/documentation/web-api) page. Only restriction being, that you need a Spotify account. 
 
+
+### API Requests in the Application
 Now about the coding part. The process of querying data from the API will be explained through the function, responsible for retrieving the liked songs by a user.
-Within the function *getSavedTracks* the first thing to be checked is, if there is a valid token. This token is required to authorize in each API request. This is done in the following way:
+Within the function *getSavedTracks* the first thing to be checked, is, if there is a valid token. This token is required to authorize in each API request. This is done in the following way:
 ```typescript
 const token = cookies().get("token")?.value;
 
@@ -24,6 +27,92 @@ const token = cookies().get("token")?.value;
     return "No token found";
   }
 ```
+
+Next up is the first actual API call. This one is just to obtain the total amount of items that need to queried from the API, since paging is used here.  
+This code snippet actually uses many different frameworks and patterns. Axios is used to make easy API calls for node.js. In typescript, Axios takes a generic, which predefines its expected type. This type comes from Zod, which is important for the typesafety and makes Zod objects, that have inferable types. Here we use the get method, which requires an url. In this case, the url is  
+"https://api.spotify.com/v1/me/tracks".  
+Furthermore, you have the option to pass a request body. Since the Spotify API is being requested, the headers with Authorization is required. Otherwise we would get the 401 response from the API, because our token is not valid. Params are also a know property in the request body object. the market is also required, which determines the targeted market for the request. This is important, because certain tracks are only available in certain countries.  
+Now we have the limit and offset property. The limit determines how many tracks should be returned and the offset marks how many tracks should be skipped. Here we only want to have 1 track returned, so we use these values. 
+
+```typescript
+const apiCall = await axios.get<z.infer<typeof apiSavedTracksResponse>>(
+    "https://api.spotify.com/v1/me/tracks",
+    {
+      headers: {
+        Authorization: "Bearer " + token,
+      },
+      params: {
+        market: "GE",
+        limit: 1,
+        offset: 0,
+      },
+    }
+  );
+```
+
+For reference, the Zod object looks like this: 
+```typescript
+const apiSavedTracksResponse = z.object({
+  limit: z.number(),
+  offset: z.number(),
+  total: z.number(),
+  items: z.array(
+    z.object({
+      track: apiTrack,
+    })
+  ),
+});
+```
+This pattern is often repeated among all Spotify API endpoints. They return an object with items, which is an array of your desired items and information about the request itself, like limit, offset and total items returned. 
+
+In the following code snippet lies the main syntax of the function. It consists of a while-loop, that loops as long as there are still tracks to be queried. Next up, the calculations of how many tracks still need to be queried. If there are more than 50, the limit will be set to 50.  
+Now the API request is send to Spotify again with the difference, that there are dynamic values transmitted every time. At the end, the data from the API is being pushed into an array using the spread operator and the current track count is increased.
+
+```typescript
+while (totalTrackCount > currentTrackCount) {
+    const currentTrackLimit =
+      totalTrackCount - currentTrackCount > 50
+        ? 50
+        : totalTrackCount - currentTrackCount;
+
+    const res = await axios.get<z.infer<typeof apiSavedTracksResponse>>(
+      "https://api.spotify.com/v1/me/tracks",
+      {
+        headers: {
+          Authorization: "Bearer " + token,
+        },
+        params: {
+          market: "GE",
+          limit: currentTrackLimit,
+          offset: currentTrackCount,
+        },
+      }
+    );
+    
+    savedTracksArray.push(...res.data.items.map((items) => items.track));
+    currentTrackCount += currentTrackLimit;
+  }
+```
+
+Lastly, the newly retrieved data is checked, if it is of the correct type and that there are no required objects or properties missing. This is again done by using the Zod framework. If there are no errors with the data, the data is afterwards returned.
+
+```typescript
+const parsedData = savedTracks.safeParse(savedTracksArray);
+
+  if (!parsedData.success) {
+    console.log(parsedData.error);
+    console.error(parsedData.error.flatten());
+    return;
+  }
+
+  return parsedData.data;
+```
+
+
+
+
+
+
 ## Terminology
 <a id="api">API</a> Application Interface  
 Reference https://www.ibm.com/topics/api
