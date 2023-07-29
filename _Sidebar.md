@@ -9,7 +9,7 @@
 ### [Overview](Workflow)
 ## Development
 ### [Frameworks and tools](Frameworks)
-### [Database](database)
+### [Database](Database)
 ## Spotify
 ### [Login Process](Authentication)
 ### [API Endpoints](Spotify%20Endpoints)
