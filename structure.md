@@ -3,27 +3,27 @@
 - sources, citing
 
 ## structure of wiki
-- [introduction](home) (Tim)
+- [introduction](Introduction.md) (Tim)
 	- What is the project about
 		general overview
 	- what is discussed in the wiki
-- [market analysis](marketAnalysis) (Jonas)
+- [market analysis](Market%20Analysis.md) (Jonas)
 	- who is this project for
 	- why is there any demand for it
 	- what is the competition
 	- why website (no pwa)
-- [Prototyping](prototyping) (Tim)
+- [Prototyping](Prototyping.md) (Tim)
 	- How was the prototyping done
 	-  Design
 		- How was the design created
 		- What / why is the Logo
-- [Which Frameworks/Tools](techStack) (Jonas)
+- [Which Frameworks/Tools](Frameworks.md) (Jonas)
 	- Licensing?
-- [Workflow](workflow) (Tim)
+- [Workflow](Workflow.md) (Tim)
 	- Issues 
 	- Pull requests usw.
 	- linter / automated jobs
-- [Spotify API Structure](spotifyApi)
+- [Spotify API Structure](Spotify%20Endpoints.md)
 	- Login (Tim)
 	- Endpoints (Jonas)
 		- how to query those
@@ -31,12 +31,12 @@
 	- Setup (Tim)
 	- Model (Jonas)
 - [Nextjs Server Actions](next/serverActions) (Tim)
-- [Boxplot visualization](boxplot.md) (Tim)
+- [Boxplot visualization](Boxplot%20Visualization.md) (Tim)
 - [Other Graphs](visualization/graphs) (Tim)
-- [Deployment](deployment) (Tim)
+- [Deployment](Deployment.md) (Tim)
 	- Azure static Web App (didnt work)
 	- Docker via ghrc and Azure
-- [Conclusion](conclusion) (Jonas / Tim)
+- [Conclusion](Conclusion.md) (Jonas / Tim)
 	- future work?
 	- assessment of project
 
