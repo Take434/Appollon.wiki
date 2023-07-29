@@ -123,11 +123,6 @@ const parsedData = savedTracks.safeParse(savedTracksArray);
   return parsedData.data;
 ```
 
-
-
-
-
-
 ## Terminology
 <a id="api">API</a> An API is a set of rules that allow different applications to communicate with each other. It acts as a facilitator to enable developers to use functionalities and data of another application or service. The way an API functions, is as followed: 
 Sending a request to an API (including headers and potentially a request body with parameters)    $\rightarrow$ API calls the underlying application for the data (if the request is valid)  
