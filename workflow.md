@@ -7,6 +7,7 @@ While the actual steps in a software development workflow vary from article to a
 - Testing [[2]](#2)[[3]](#3)
 - Deployment [[1]](#1)[[2]](#2)[[3]](#3)
 - Maintenance  [[1]](#1)[[2]](#2)[[3]](#3)  
+
 In the case of Appollon the first two stages, Planning and Product Design, are already covered in the [Prototyping](Prototyping.md) part of this wiki and will thus not be explained here.
 
 ## Different Approaches
