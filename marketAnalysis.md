@@ -1,6 +1,6 @@
 ### Targeted Audience
 
-The project generally revolves around Spotify users. The type of person can depend on whether they simply want to share their statistics with friends and family or are actually interested in getting an in-depth insight into their listening behavior, like genres/artists or more specific: a breakdown of their playlists audio features. The age of most Spotify users ranges from 18 to 34 with 55% back in March 2018 in USA [[5]](#5)
+The project generally revolves around Spotify users. The type of person can depend on whether they simply want to compare their statistics with friends and family or are interested in getting an in-depth insight into their listening behavior, like genres and artists or more specific: a breakdown of their playlists audio features. The age of most Spotify users ranges from 18 to 34 with 55% back in March 2018 in USA [[5]](#5).  
 
 ### What's the demand for it?
 
@@ -29,9 +29,10 @@ What we didn't like about this website however is, that design was not in the de
 2. audio features for tracks
 3. recommendations based on artists/tracks/genres and said audio features
 
-Due to this, our applications focus was heavily on the design and on contributing more detailed data. At the time of writing this, the recommendations are not yet implemented, though it is something for the future.
+Due to this, the applications focus was heavily on the design part and on contributing more detailed data. At the time of writing this, the recommendations are not yet implemented, though it is something for the future.
 
 ### Why a website?
+The application uses nextjs newest experimental feature called server-actions. Since they were just recently released, they do not support a PWA (progressive web app)
 
 
 ## References

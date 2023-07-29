@@ -131,7 +131,7 @@ const parsedData = savedTracks.safeParse(savedTracksArray);
 
 ## Terminology
 <a id="api">API</a> An API is a set of rules that allow different applications to communicate with each other. It acts as a facilitator to enable developers to use functionalities and data of another application or service. The way an API functions, is as followed: 
-Sending a request to an API (including headers and potentially a request body with parameters)   $\rightarrow$ API calls the underlying application for the data (if the request is valid)  
+Sending a request to an API (including headers and potentially a request body with parameters)    $\rightarrow$ API calls the underlying application for the data (if the request is valid)  
 $\rightarrow$ data is sent to the API  
 $\rightarrow$ response with the data is sent back to the requester  
 A common example for an API would be various logins. For example Paypal when purchasing items [[8]](#8).
@@ -142,6 +142,6 @@ A common example for an API would be various logins. For example Paypal when pur
 <a id="3">[3]<a/> Spotify Docs [Overview](https://developer.spotify.com/documentation/web-api)  
 <a id="4">[4]<a/> Spotify Docs [Scopes](https://developer.spotify.com/documentation/web-api/concepts/scopes)  
 <a id="5">[5]<a/> Spotify Docs [Rate Limits](https://developer.spotify.com/documentation/web-api/concepts/rate-limits)  
-<a id="6">[6]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)
-<a id="7">[7]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)
+<a id="6">[6]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)  
+<a id="7">[7]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)  
 <a id="8">[8]<a/> IBM [What is an API?](https://www.ibm.com/topics/api)

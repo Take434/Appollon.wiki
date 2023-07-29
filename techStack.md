@@ -1,3 +1,5 @@
+TODO: PRISMA https://www.prisma.io/docs/concepts/components/prisma-schema/relations/many-to-many-relations
+
 Many frameworks are used in Appollon to increase developer productivity and user experience.
 The Project involves the following frameworks:
 1. Tailwind
