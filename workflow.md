@@ -7,8 +7,8 @@ While the actual steps in a software development workflow vary from article to a
 - Testing [[2]](#2)[[3]](#3)
 - Deployment [[1]](#1)[[2]](#2)[[3]](#3)
 - Maintenance  [[1]](#1)[[2]](#2)[[3]](#3)  
-
-In the case of Appollon the first two stages, Planning and Product Design, are already covered in the [prototyping](prototyping) part of this wiki and will thus not be explained here.
+[[Appollon.wiki.out]]
+In the case of Appollon the first two stages, Planning and Product Design, are already covered in the [Prototyping](Prototyping.md) part of this wiki and will thus not be explained here.
 
 ## Different Approaches
 There are multiple different models as described by Kendra Risener in his study [[4]](#4).  
@@ -17,7 +17,7 @@ It is outside of the scope of this wiki to explain the these because, in the cas
 ## Workflow in Appollon
 Instead it was decided to follow an approach loosely inspired by SCRUM:  
 
-As the first step it was necessary to define features wanted in the application to read more about this, refer to [this](prototyping) wiki page.  
+As the first step it was necessary to define features wanted in the application to read more about this, refer to [this](Prototyping.md) wiki page.  
 
 After that a prototype of the site had to be developed, this process is described in the Prototyping-Section of the wiki.  
 
@@ -25,7 +25,7 @@ The Development step was achieved by defining features that should be implemente
 
 Testing did not take place as a separate stage, features were tested by both developers after implementation. 
 
-The Deployment stage has its own [wiki page](deployment) discussing the strategies and problems involved.
+The Deployment stage has its own [wiki page](Deployment.md) discussing the strategies and problems involved.
 
 Since the site is not yet finished the maintenance step has not been reached.
 
