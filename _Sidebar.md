@@ -1,21 +1,21 @@
 # Appollon Wiki
-### [Introduction](Introduction.md)
-### [Market Analysis](Market%20Analysis.md)
+### [Introduction](Introduction)
+### [Market Analysis](Market%20Analysis)
 ## Prototyping
-### [Overview](Prototyping.md)
-### [Wireframing](Wireframing.md)
-### [Prototypes](Prototypes.md)
+### [Overview](Prototyping)
+### [Wireframing](Wireframing)
+### [Prototypes](Prototypes)
 ## Workflow
-### [Overview](Workflow.md)
+### [Overview](Workflow)
 ## Development
-### [Frameworks and tools](Frameworks.md)
+### [Frameworks and tools](Frameworks)
 ### [Database](database)
 ## Spotify
-### [Login Process](Authentication.md)
-### [API Endpoints](Spotify%20Endpoints.md)
+### [Login Process](Authentication)
+### [API Endpoints](Spotify%20Endpoints)
 ## Data Visualization
-### [Boxplots](Boxplot%20Visualization.md)
+### [Boxplots](Boxplot%20Visualization)
 ## Deployment
-### [Overview](Deployment.md)
+### [Overview](Deployment)
 ## Conclusion
-### [Summary](Conclusion.md)
+### [Summary](Conclusion)
