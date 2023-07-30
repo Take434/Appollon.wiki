@@ -7,8 +7,7 @@ The Project involves the following frameworks:
 3. NextJs
 	Nextjs is a fullstack framework. Meaning, that it assists in both back- and frontend developing. Its main focus lies in the performance optimization and the directory-based routing, which is provided by the App-Router. It's based on the React library and makes use of its behavior. Furthermore, Nextjs has an experimental feature called server-actions. These give an easy option for requests to the server and are used in this application [[4]](#4).
 
-
-2. Zod
+3. Zod
 	Zod is used to provide type safety. It essentially checks if a certain object, for example one that comes from the Spotify API, is of another type and prints detailed errors if that's not the case. It offers many options for nullable properties or special enums and simply helps that there is no wrong types within your application.
 
 ## References

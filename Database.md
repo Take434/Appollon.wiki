@@ -1,4 +1,4 @@
-# Structure
+# Setup
 
 The database structure is based off of the MySql database management system. It is one of the most-known systems for relational databases. Relational meaning, that the foundation of the database are relations [[4]](#4).  
 The application was first introduced to a local database, which was set up using a docker container. After that, the database was deployed on Azure. More about this can be read on the [Deployment](Deployment) page  

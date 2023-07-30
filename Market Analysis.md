@@ -4,9 +4,9 @@ The project generally revolves around Spotify users. The type of person can depe
 
 ### What's the demand for it?
 
-Spotify is the largest music streaming service in the world with a total of 515 million monthly active users at the start of 2023. This number consists of 210 million premium subscriptions and 305 million free accounts [[1]](#1). Adding onto this, is Spotifys steady increase in monthly active users across the past 8 years [[2]](#2).
+Spotify is the largest music streaming service in the world with a total of 515 million monthly active users at the start of 2023. This number consists of 210 million premium subscriptions and 305 million free accounts [[1]](#1). Adding onto this, is Spotify's steady increase in monthly active users across the past 8 years [[2]](#2).
 
-Furthermore Spotify has a system called "Spotify Wrapped", which is a highlight of the users activity on Spotify at the end of the year. This feature contains statistics about your most streamed tracks, favorite artists and popular playlists, supported by listening time. It also gives insights about unique tracks or genres, that you listened to [[6]](#6).  Spotify Wrapped is a highly supported system by its users with more than 400 million social media posts featuring it in the first 3 days of its release last year, as described in a Sprout Blog [[3]](#3).
+Furthermore Spotify has a system called "Spotify Wrapped", which is a highlight of the users activity on Spotify at the end of the year. This feature contains statistics about a users most streamed tracks, favorite artists and popular playlists, supported by listening time. It also gives insights into unique tracks or genres, that they listened to [[6]](#6). Spotify Wrapped is a highly supported system by its users with more than 400 million social media posts featuring it in the first 3 days of its release last year, as described in a Sprout Blog [[3]](#3).
 
 ### Competition
 
@@ -32,8 +32,7 @@ What we didn't like about this website however is, that design was not in the de
 Due to this, the applications focus was heavily on the design part and on contributing more detailed data. At the time of writing this, the recommendations are not yet implemented, though it is something for the future.
 
 ### Why a website?
-The application uses nextjs newest experimental feature called server-actions. Since they were just recently released, they do not support a PWA (progressive web app)
-The application is built as a web app instead of a PWA mainly because of the experimental features from Nextjs. The server-actions lack in-depth documentations for building a PWA and there are other frameworks and libraries that offer better support. While most features of a PWA would be handy for our application, including an offline-modus and an app-like design
+The application uses Nextjs newest experimental feature called server-actions. Since they were just recently released, they do not support a PWA (progressive web app). The application is built as a web app instead of a PWA mainly because of the experimental features from Nextjs. The server-actions lack in-depth documentations for building a PWA and there are other frameworks and libraries that offer better support. While most features of a PWA would be handy for our application, including an offline-modus and an app-like design
 
 
 ## References
