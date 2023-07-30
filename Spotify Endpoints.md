@@ -1,3 +1,5 @@
+### General
+
 The Spotify API (Application Programming Interface, a deeper explanation can be found [here](#7)) has many different endpoints providing you with unique data. These range from general data about available genres to querying public playlists, getting recommendations or even user-specific data about their profile and playlists. Besides get methods, Spotify allows certain post-/put- and delete methods. These perform actions such as removing/adding tracks to playlists or following/unfollowing artists [[2]](#2), [[3]](#3).  
 
 It is important to know, that some of these endpoints require different scopes. These scopes are essentially permissions that the user has to give the app to perform certain actions in behalf of them. For example, to get the liked songs of a user, the app needs the "user-library-read" scope to query the endpoint successfully [[4]](#4).  
@@ -124,7 +126,7 @@ const parsedData = savedTracks.safeParse(savedTracksArray);
 ```
 
 ## Terminology
-<a id="api">API</a> An API is a set of rules that allow different applications to communicate with each other. It acts as a facilitator to enable developers to use functionalities and data of another application or service. The way an API functions, is as followed: 
+<a id="api">[API]</a> An API is a set of rules that allow different applications to communicate with each other. It acts as a facilitator to enable developers to use functionalities and data of another application or service. The way an API functions, is as followed: 
 Sending a request to an API (including headers and potentially a request body with parameters)    $\rightarrow$ API calls the underlying application for the data (if the request is valid)  
 $\rightarrow$ data is sent to the API  
 $\rightarrow$ response with the data is sent back to the requester  
