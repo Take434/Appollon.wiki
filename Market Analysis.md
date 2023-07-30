@@ -18,7 +18,7 @@ Stats for Spotify has 4 main features:
 2. Displaying your top artists ![](images/StatsForSpotify_TopArtists.png)
 3. Displaying your top Genres ![](images/StatsForSpotify_TopGenres.png)
 4. Displaying your recently played tracks ![](images/StatsForSpotify_RecentlyPlayed.png)
-source: [[4]](#4)
+									_source: [[4]](#4)_
 
 Furthermore it allows you to change the time period of your rankings between the last 4 weeks, the last 6 months and of all time.
 This website enables simple usage of these 4 features and has a really basic design with the focus on the actual data. All of this data can be collected straight from the API without any processing, the only thing required for that, is the permission from the User.
@@ -33,24 +33,17 @@ Due to this, the applications focus was heavily on the design part and on contri
 
 ### Why a website?
 The application uses nextjs newest experimental feature called server-actions. Since they were just recently released, they do not support a PWA (progressive web app)
+The application is built as a web app instead of a PWA mainly because of the experimental features from Nextjs. The server-actions lack in-depth documentations for building a PWA and there are other frameworks and libraries that offer better support. While most features of a PWA would be handy for our application, including an offline-modus and an app-like design
 
 
 ## References
-<a id="1">[1]<a/>
-Spotify Finances pdf
-[Link](https://s29.q4cdn.com/175625835/files/doc_financials/2023/Shareholder-Deck-Q1-2023-FINAL.pdf)  
-<a id="2">[2]<a/>
-Spotify monthly active users by statista
-[Link](https://www.statista.com/statistics/367739/spotify-global-mau/)  
+<a id="1">[1]<a/> Spotify [Finances PDF](https://s29.q4cdn.com/175625835/files/doc_financials/2023/Shareholder-Deck-Q1-2023-FINAL.pdf) accessed on 25.07.2023  
+<a id="2">[2]<a/> Statista [Spotify Monthly Active Users](https://www.statista.com/statistics/367739/spotify-global-mau/) accessed on 25.07.2023  
 <a id="3">[3]<a/>
-Sprout Blog by Katie Woods
-[Link](https://sproutsocial.com/insights/spotify-wrapped/)  
+Sprout Blog by Katie Woods [Link](https://sproutsocial.com/insights/spotify-wrapped/) accessed on 25.07.2023  
 <a id="4">[4]<a/>
-Stats for Spotify Images
-[Link](https://www.statsforspotify.com/)
+Stats for Spotify [Images](https://www.statsforspotify.com/) accessed on 25.07.2023  
 <a id="5">[5]<a/>
-User Statistics Age Spotify
-[Spotify users by age in the U.S. 2018 | Statista](https://www.statista.com/statistics/475821/spotify-users-age-usa/)
+Statista [Spotify users by age in the U.S. 2018](https://www.statista.com/statistics/475821/spotify-users-age-usa/) accessed on 25.07.2023  
 <a id="6">[6]<a/>
-Spotify about
-[Spotify Wrapped](https://newsroom.spotify.com/2022-wrapped/)
+Spotify [Spotify Wrapped](https://newsroom.spotify.com/2022-wrapped/) accessed on 25.07.2023
