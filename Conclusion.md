@@ -7,7 +7,7 @@ Furthermore, there are many features that still need implementation before Appol
 
 ## Future Work
 The first features to be implemented, will be the ones described in the prototype. These include the __Listening History__, the __Personal Stats__ and an overhaul of the __Analyse your Playlist__ page to contain information about artists and possibly genres. Furthermore, the implementation of a blob storage is planned. The blob storage will contain the profile pictures of the users and the cover links from playlist, since their links might change. For this, the exact Spotify Developer Terms would need to be checked again, to ensure that the app is following the rules.  
-After these are implemented, creating a recommendation page is planned. This would give the user an easy and user-friendly way to input different seed artists, tracks or genres to find songs, which they like. The Spotify app already has a very restricted recommendations feature, which shows tracks based on created playlists. Getting recommendations for other playlists is not possible.  
+After these features are implemented, creating a recommendation page is planned. This would give the user an easy and user-friendly way to input different seed artists, tracks or genres to find songs, which they like. The Spotify app already has a very restricted recommendations feature, which shows tracks based on created playlists. Getting recommendations for other playlists is not possible.  
 
 There are still bugs in the app. Some of the bigger issues include:  
 

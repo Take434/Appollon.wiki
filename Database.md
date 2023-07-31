@@ -1,18 +1,15 @@
 # Setup
 
-Appollon utilizes a MySql database, which is one of the most-known systems for relational databases. Relational meaning, that the database is structured around relations between entities [[4]](#4).  
+Appollon utilizes a MySql database, which is one of the most popular systems for relational databases. Relational meaning, that the database is structured around relations between entities [[4]](#4).  
 At first the application used a local database, which was set up using a docker container. After that, the database was deployed on Azure. 
 
 # Model
-
-EXPLANATION NEEDED
 The term "Model" has two different meanings in this context. The first one, is a model in reference to a database. Here it refers to the whole database schema, including all entities and their relations.
 If looked at from a code perspective, the model refers to a type. That type has a name and contains properties, which could be anything from a string to a new object [[7]](#7).  
-The application uses two different types of models. The API models, which are used to retrieve the correct data from the Spotify API and the database/application models, which are used within the database and along the application.  
+Appollon uses two different types of models. The API models, which are used to retrieve the correct data from the Spotify API and the database / application models, which are used within the database and along the application.  
 
 ### API Models
-
-The API models are based on Spotify's API. They usually follow a pattern, which is similar across most endpoints. All API models utilize the Zod library, which guarantees type-safety for all http requests. An example for an API model looks as followed:
+The API models are based on Spotify's API. They usually follow a pattern, which is similar across most endpoints. All API models utilize the Zod library, which guarantees type-safety for all http requests. An example for an API model looks as follows:
 
 ```typescript
 export const apiPlaylist = z.object({
@@ -31,9 +28,9 @@ export const apiPlaylist = z.object({
 });
 ```
 
-This is the response object received from the Spotify API when the application queries a single playlist [[3]](#3). The playlist object returned from the API actually offers more information, but these are the properties, which are needed for Appollon.  
+This is the response object received from the Spotify API when the application queries a single playlist [[3]](#3). The playlist object returned from the API actually offers more information, but the properties shown above are the ones, which are needed for Appollon.  
 When the application queries multiple playlists, which is usually the case, a slightly different approach is used.  
-First, a request to retrieve basic data about the playlists is emitted. The model that is returned, looks as followed (note that the `apiSimplifiedPlaylistObject` does not contain any tracks yet) [[1]](#1):
+First, a request to retrieve basic data about the playlists is emitted. The model that is returned, looks as follows (note that the `apiSimplifiedPlaylistObject` does not contain any tracks yet) [[1]](#1):
 
 ```typescript
 const apiPlaylistResponse = z.object({
@@ -76,10 +73,10 @@ model Track {
 }
 ```
 
-The [ER-Diagram](#erd) corresponding to the prisma schema would look like this. It does not include the tables, which are created by Prisma to apply the many-to-many relations. It shows the entities with their properties, including the type and whether they are a key attribute.
+The [ER-Diagram](#erd) corresponding to the prisma schema would look like this. It shows the entities with their properties, including the type and whether they are a key attribute. Some of these tables are essential to realize the many-to-many relationships. Furthermore, it shows whether an attribute is NN (NOT NULL). The type `VARCHAR(191)` represents a string and the `TEXT` type is a string, which has more space allocated. 
 
 ![](images/PrismaERDiagram.svg)
-_The diagram is generated using the [prisma erd generator](https://www.npmjs.com/package/prisma-erd-generator) package_
+_The diagram is created using the [db diagram](https://dbdiagram.io/home) website_
 
 These models can be easily accessed in the code by importing them from the prisma client and type casting them.  
 

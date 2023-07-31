@@ -1,9 +1,9 @@
-The Spotify API (Application Programming Interface, a deeper explanation can be found [here](#api)) has many different endpoints providing you unique data. These range from general data about available genres to querying public playlists, getting recommendations or even user-specific data about their profile and playlists. Besides get methods, Spotify allows certain post- / put- and delete methods. These perform actions such as removing/adding tracks to playlists or following / un-following artists [[2]](#2)[[3]](#3).  
+The Spotify Web API (Application Programming Interface, a deeper explanation can be found [here](#api)) has many different endpoints providing unique data. These range from general data about available genres to querying public playlists, getting recommendations or even user-specific data about their profile and playlists. Besides get-methods, Spotify allows certain post- / put- and delete methods. These perform actions such as removing / adding tracks to playlists or following / un-following artists [[2]](#2)[[3]](#3).  
 
 It is important to know, that some of these endpoints require different scopes. These scopes are essentially permissions that the user has to give the app to perform certain actions in behalf of them. For example, to get the liked songs of a user, the app needs the "user-library-read" scope to query the endpoint successfully [[4]](#4).  
 
 Requesting a Spotify endpoint returns 1 of 4 specific status codes [[2]](#2):
-- 200: OK - a successful request, the results will be returned
+- 200: OK - a successful request, possible results will be returned
 - 401: Unauthorized - the request either did not include user authorization or it included invalid ones
 - 403: Forbidden - a successful request was sent, but the server refused to fulfill it 
 - 429: Too Many Requests - the app sent too many requests to the API
@@ -16,8 +16,8 @@ The second one is the *limit*, which tells the API how many items to return. The
 Since a more detailed explanation of the concept of pagination is out of scope for this project, a more in-depth document can be found [here](https://dev.to/pragativerma18/unlocking-the-power-of-api-pagination-best-practices-and-strategies-4b49)
 
 ### Endpoints
-The application uses 6 main endpoints, which are queried, to gain the data.  
-First one being the `/me` endpoint. This one provides general information about the user, like their name and their profile picture. This one is queried right at the start, after the login process finished.  
+The application uses six main endpoints, which are queried, to gain the data.  
+The first one being the `/me` endpoint. This one provides general information about the user, like their name and their profile picture. This one is queried right at the start, after the login process finished.  
 
 Secondly, querying the  `/me/playlists` endpoint retrieves data about a user's playlists, including ones they created themselves or those they are following. This endpoint only provides general information, like the title, the name of the creator, a cover link and more. This does not include any tracks yet, because these are obtained from the `/playlists/playlistId/tracks` endpoint.  
 
@@ -41,9 +41,9 @@ const token = cookies().get("token")?.value;
 ```
 
 Next up is the first actual API call. This one is just to obtain the total amount of items that need to be queried from the API, since paging is used here.  
-This code snippet uses many different libraries and patterns. Axios is used to make easy API calls for node.js. In typescript, Axios takes a generic, which predefines its expected type. This type comes from Zod, which is important for the type-safety and makes Zod objects, that have inferable types. Here the get method is used, which requires an url. In this case, the url is  
+This code snippet uses many different libraries and patterns. Axios is used to make easy API calls for node.js. In typescript, Axios takes a generic, which predefines its expected type. This type comes from Zod, which is important for the type-safety and makes Zod objects, that have inferable types. Here the get-method is used, which requires an url. In this case, the url is  
 `https://api.spotify.com/v1/me/tracks`.  
-Since the Spotify API is being requested, the authorization-header is required. Otherwise a 401 response would be returned, because our token is not valid. Additionally the following parameters have to be provided:  
+Since the Spotify API is being requested, the authorization-header is required. Otherwise a 401 response would be returned, because the token is not valid. Additionally the following parameters have to be provided:  
 - `market`, which determines the targeted market for the request. This is important, because certain tracks are only available in certain countries.  
 - `limit`, sets how many tracks should be returned.  
 - `offset`, specifies how many tracks should be skipped.  
@@ -109,7 +109,7 @@ while (totalTrackCount > currentTrackCount) {
   }
 ```
 
-Lastly, the newly retrieved data is checked, if it is of the correct type and there are no required objects or properties missing. This is again done by using the Zod framework. If there are no errors with the data, the data is returned.
+Lastly, the newly retrieved data is checked, whether it is of the correct type and there are no required objects or properties missing. This is again done by using the Zod library. If there are no errors with the data, the data is returned.
 
 ```typescript
 const parsedData = savedTracks.safeParse(savedTracksArray);
@@ -141,3 +141,5 @@ A common example for an API would be Twitter. Twitter has an API, which lets oth
 <a id="5">[5]<a/> Spotify Docs [Rate Limits](https://developer.spotify.com/documentation/web-api/concepts/rate-limits) last accessed 21.07.2023  
 <a id="6">[6]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks) last accessed 21.07.2023  
 <a id="7">[7]<a/> IBM [What is an API?](https://www.ibm.com/topics/api) last accessed 24.07.2023
+<a id="8">[8]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks) last accessed 21.07.2023  
+<a id="9">[9]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks) last accessed 21.07.2023  
