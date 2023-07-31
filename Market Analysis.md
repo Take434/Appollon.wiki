@@ -15,10 +15,13 @@ There are already a handful of Apps, which contribute data about users listening
 Stats for Spotify has 4 main features:
 
 1. Displaying your top tracks ![](images/StatsForSpotify_TopTracks.png)
+	_source: [[4]](#4)_
 2. Displaying your top artists ![](images/StatsForSpotify_TopArtists.png)
+	_source: [[4]](#4)_
 3. Displaying your top Genres ![](images/StatsForSpotify_TopGenres.png)
+	_source: [[4]](#4)_
 4. Displaying your recently played tracks ![](images/StatsForSpotify_RecentlyPlayed.png)
-									_source: [[4]](#4)_
+	_source: [[4]](#4)_
 
 Furthermore it allows you to change the time period of your rankings between the last 4 weeks, the last 6 months and of all time.
 This website enables simple usage of these 4 features and has a really basic design with the focus on the actual data. All of this data can be collected straight from the API without any processing, the only thing required for that, is the permission from the User.
@@ -36,12 +39,12 @@ The application uses Nextjs newest experimental feature called server-actions. S
 
 
 ## References
-<a id="1">[1]<a/> Spotify [Finances PDF](https://s29.q4cdn.com/175625835/files/doc_financials/2023/Shareholder-Deck-Q1-2023-FINAL.pdf) accessed on 25.07.2023  
-<a id="2">[2]<a/> Statista [Spotify Monthly Active Users](https://www.statista.com/statistics/367739/spotify-global-mau/) accessed on 25.07.2023  
+<a id="1">[1]<a/> Spotify [Finances PDF](https://s29.q4cdn.com/175625835/files/doc_financials/2023/Shareholder-Deck-Q1-2023-FINAL.pdf) accessed on 20.07.2023  
+<a id="2">[2]<a/> Statista [Spotify Monthly Active Users](https://www.statista.com/statistics/367739/spotify-global-mau/) accessed on 20.07.2023  
 <a id="3">[3]<a/>
 Sprout Blog by Katie Woods [Link](https://sproutsocial.com/insights/spotify-wrapped/) accessed on 25.07.2023  
 <a id="4">[4]<a/>
-Stats for Spotify [Images](https://www.statsforspotify.com/) accessed on 25.07.2023  
+Stats for Spotify [Images](https://www.statsforspotify.com/) accessed on 24.07.2023  
 <a id="5">[5]<a/>
 Statista [Spotify users by age in the U.S. 2018](https://www.statista.com/statistics/475821/spotify-users-age-usa/) accessed on 25.07.2023  
 <a id="6">[6]<a/>

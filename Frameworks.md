@@ -1,7 +1,11 @@
 Many frameworks and Libraries are used in Appollon to increase developer productivity and user experience.
 The Project involves the following frameworks:
-1. Tailwind
-	Tailwind is the main styling framework. It provides classes similar to bootstrap with the difference that each class usually only applies one CSS property. This enables really specific styling options without having to write any custom CSS ourselves. Out of the box, features like pseudo-classes supporting events or typing arbitrary values, are included within tailwind. Furthermore it supplies a simple way to implement responsive design [[1]](#1).
+
+## Tailwind
+Tailwind is the main styling framework. It provides classes similar to bootstrap with the difference that each class usually only applies one CSS property. This enables really specific styling options without having to write any custom CSS ourselves. Out of the box, features like pseudo-classes supporting events or typing arbitrary values, are included within tailwind. Furthermore it supplies a simple way to implement responsive design [[1]](#1).
+
+## Prisma
+
 2. Prisma
 	Prisma is the main database framework. The decision to employ Prisma came from its ease of  use and developer-friendly features. It comes with auto-generated typescript types and uses  smart queries to increase performance. Smart Queries mean that Prisma checks if similar requests to the database are sent at similar times and batches them together, resulting in less calls to the database and therefore increase performance [[2]](#2). Prisma studio, a web interface to create, read, edit or delete data, is an out-of-box feature, that comes alongside Prisma [[3]](#3). There is one problem with it though, which is that Prisma does not support creating many entities at once that have nested objects. More on this topic can be found [here](https://github.com/prisma/prisma/issues/5455)
 3. NextJs
