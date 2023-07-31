@@ -31,7 +31,7 @@ _screenshot of second design_
 Because it was decided, that this design would be implemented it also includes a loading page.  
 Another important difference to the first design is the homepage, which now includes the users Spotify profile picture instead of a stock image. Because of this the layout had to be changed, as the profile picture is perfectly square and would not have fit with the layouts from the wireframing stage.
 
-## Resources
+## References
 All images on this page are screenshot of our own work.
 
 <a id="1">[1]</a>  Yana Bondarchuk [50+ Dark Mode Usage Statistics For 2023 (Trends & Facts)](https://marketsplash.com/dark-mode-usage-statistics/#:~:text=The%20phrase%20%22dark%20mode%22%20began,dark%20mode%20over%20light%20mode.) accessed 31.07.2023
