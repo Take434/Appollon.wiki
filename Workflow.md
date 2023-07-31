@@ -48,7 +48,7 @@ It is also possible to add more requirements that have to be met before a pull r
 
 In Appollon the code linter is run when a pull request is created and it has to succeed without any errors before the request can be approved and merged. This ensures, that the code on the main branch is always up to the standards set in the linter, thus creating a higher code quality.
 
-## Resources
+## References
 <a id="1">[1]</a> Vishal Pallerla 2022 [Why You Should Invest In Developer Workflow Optimization](https://www.devzero.io/blog/why-you-should-invest-in-developer-workflow-optimization) accessed 26.07.2023  
 <a id="2">[2]</a> Victoria Puzhevichm 2022 [How to Create an Optimized Software Development Workflow](https://scand.com/company/blog/optimize-development-workflow/) accessed 26.07.2023  
 <a id="3">[3]</a> Andreja Velimirovic 2022 [What is SDLC? Understand the Software Development Life Cycle](https://phoenixnap.com/blog/software-development-life-cycle) accessed 26.07.2023  
