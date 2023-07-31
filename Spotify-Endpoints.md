@@ -140,6 +140,6 @@ A common example for an API would be Twitter. Twitter has an API, which lets oth
 <a id="4">[4]<a/> Spotify Docs [Scopes](https://developer.spotify.com/documentation/web-api/concepts/scopes) last accessed 21.07.2023  
 <a id="5">[5]<a/> Spotify Docs [Rate Limits](https://developer.spotify.com/documentation/web-api/concepts/rate-limits) last accessed 21.07.2023  
 <a id="6">[6]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks) last accessed 21.07.2023  
-<a id="7">[7]<a/> IBM [What is an API?](https://www.ibm.com/topics/api) last accessed 24.07.2023
+<a id="7">[7]<a/> IBM [What is an API?](https://www.ibm.com/topics/api) last accessed 24.07.2023  
 <a id="8">[8]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks) last accessed 21.07.2023  
 <a id="9">[9]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks) last accessed 21.07.2023  
