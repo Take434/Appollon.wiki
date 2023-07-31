@@ -2,9 +2,8 @@ This page will give only a very short overview of the deployment process of Appo
 There might be an update in the future to describe the deployment in further detail, but due to length limitations in the context of the university project this page will be limited to notes for now.
 
 ## First Deployment Idea
-The Idea was to have the deployment of Appollon done in Microsoft Azure.
-
-## Problems with Azure
+The Idea was to have the deployment of Appollon done in Microsoft Azure.  
+But due to the following problems this idea was abandoned
 - The Static Web App did not fit the project / did not work
 - Deployment using Docker
 	- Problems getting the docker image because of pnpm [[2]](#2)
@@ -28,10 +27,7 @@ The Idea was to have the deployment of Appollon done in Microsoft Azure.
 		- Asked on the official Azure discord, but no answers yet
 
 ## Vercel deployment
-- Because azure did not work Vercel was chosen
-- The process is very simple [[4]](#4)
-- Vercel has developed Next.js so there is great integration
-- Configuration to use a custom domain is simple
+Because the Azure deployment did not work, it was decided to utilize Vercel. This company also developed Next.js, so they offer very good integration and make the deployment process as simple as possible. Furthermore it was very simple to chose a custom domain.
 
 ### Restrictions of Vercel
 - Limited reply time for server actions
