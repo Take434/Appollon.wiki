@@ -1,4 +1,4 @@
-The main functionality of Appollon is the visualization of the users Spotify Data. This page aims to explain the why and how Box-Whisker-Plots were chosen to represent the audio features of songs.
+The main functionality of Appollon is the visualization of the users Spotify Data. This page aims to explain the reasons why Box-Whisker-Plots were chosen to represent the audio features of songs.
 
 ## What is a boxplot?
 Boxplots are graphs used to represent a data set's  
