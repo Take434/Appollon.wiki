@@ -44,4 +44,4 @@ The application uses Nextjs newest experimental feature called server-actions. S
 <a id="4">[4]<a/> Stats for Spotify [Images](https://www.statsforspotify.com/) accessed on 24.07.2023  
 <a id="5">[5]<a/> Statista [Spotify users by age in the U.S. 2018](https://www.statista.com/statistics/475821/spotify-users-age-usa/) accessed on 25.07.2023  
 <a id="6">[6]<a/> Spotify [Spotify Wrapped](https://newsroom.spotify.com/2022-wrapped/) accessed on 25.07.2023  
-<a id="7">[7]<a/> appinventiv blog by Prateek Saxena [Spotify Statistics Facts](https://appinventiv.com/blog/spotify-statistics-facts/) accessed on 31.07.2023
+<a id="7">[7]<a/> appinventiv Blog by Prateek Saxena [Spotify Statistics Facts](https://appinventiv.com/blog/spotify-statistics-facts/) accessed on 31.07.2023
