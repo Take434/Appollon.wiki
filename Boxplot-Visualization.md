@@ -32,7 +32,7 @@ _Screenshot of the about page detailing how to read the boxplots_
 
 ## Implementing the boxplots
 While there are some react libraries providing boxplot components (e. g. [this](https://www.react-graph-gallery.com/boxplot), [this](https://apexcharts.com/react-chart-demos/box-whisker-charts/basic/)) none of these fit the use case of Appollon. Therefore it was decided to write a boxplot component from scratch.  
-The approach chose was to first normalize the data, then calculate all the statistics and use those to render an SVG. There were several challenges to overcome with this, a very detailed summary of the implementation can be found [in this comment](https://github.com/Take434/Appollon/issues/8#issuecomment-1613746360).  
+The approach chosen was to first normalize the data, then calculate all the statistics and use those to render an SVG. There were several challenges to overcome with this, a very detailed summary of the implementation can be found [in this comment](https://github.com/Take434/Appollon/issues/8#issuecomment-1613746360).  
 
 There are a few different types of this boxplot component to help in different use-cases:  
 

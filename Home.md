@@ -3,10 +3,10 @@ _Appollon Logo, created by Tim_
 
 ---
 This wiki aims to explain Appollon, a project which was developed in the context of a course at the university.
-It will give an overview over the project, explain for whom the website was developed, discuss the prototyping / design choices and explain some of the more interesting technical details.
+It will give an overview over the project, cover the target audience, discuss the prototyping / design choices and explain some of the more interesting technical details.
 
 ## What is Appollon
-This project aims to visualize a users Musical Preferences.  
+This project was developed to visualize a users Musical Preferences.  
 In order to achieve this, it utilizes the Spotify API, meaning that a Spotify account is required for the app to function.  
 Currently the following features are implemented: 
 - login with your Spotify account
@@ -16,7 +16,7 @@ Currently the following features are implemented:
 The following will be implemented in the near future:
 - View your personal stats from a specified time span
 
-There are more things that need implementation before the app can move on from pre-release stage, these will be discussed in the [Conclusion](Conclusion.md).
+There are more things that need implementation before the app can move on from pre-release stage, these will be discussed in the [Conclusion](Conclusion).
 
 ## Scope of the University Project
 The Project took place over the span of approximately 4 months, therefore the focus was not on creating a finished product. Instead the task was pretty open and let the students choose in which aspects of the project they wanted to invest more time.  

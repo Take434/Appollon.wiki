@@ -44,4 +44,4 @@ The next step is the actual [high fidelity prototyping](Prototypes)
 <a id="3">[3]</a> interaction design foundation [what is wireframing](https://www.interaction-design.org/literature/topics/wireframing#:~:text=Wireframing%20is%20a%20process%20where,user%2Dfocused%20prototypes%20and%20products) accessed on 25.07.2023  
 <a id="4">[4]</a> Jamie Juviler 2022 [8 Login Screen Best Practices for your website or app](https://blog.hubspot.com/website/login-screen) accessed on 25.07.2023  
 <a id="5">[5]</a> Palak Sanghani 2023 [15 mobile app design best practices](https://www.thoughtspot.com/data-trends/best-practices/mobile-app-design-best-practices) accessed on 25.07.2023  
-<a id="6">[6]</a> Sandor Zelenka 2019 [5 Awesome App Home Pages: How Great Design Increases User Loyalty](https://uxstudioteam.com/ux-blog/app-home-pages/) accessed 31.07.2023  
+<a id="6">[6]</a> Sandor Zelenka 2019 [5 Awesome App Home Pages: How Great Design Increases User Loyalty](https://uxstudioteam.com/ux-blog/app-home-pages/) accessed 31.07.2023

@@ -5,47 +5,47 @@ There might be an update in the future to describe the deployment in further det
 The Idea was to have the deployment of Appollon done in Microsoft Azure.
 
 ## Problems with Azure
-- the Static Web App did not fit the project / did not work
+- The Static Web App did not fit the project / did not work
 - Deployment using Docker
 	- Problems getting the docker image because of pnpm [[2]](#2)
-	- deploying to GHCR [[1]](#1) worked well enough
-	- connecting to Azure required additional steps [[3]](#3)
-		- had to create an application in the application registry
-		- connect this application to the azure subscription
-		- give the application Collaborator access
+	- Deploying to GHCR [[1]](#1) worked well enough
+	- Connecting to Azure required additional steps [[3]](#3)
+		- Had to create an application in the application registry
+		- Connect this application to the azure subscription
+		- Give the application Collaborator access
 		- Use the Application Credentials in the GitHub action
-	- deploying to Azure does not work
+	- Deploying to Azure does not work
 		- For some reason the image seems to be corrupted or not functional
-			- the container remains stuck in a waiting state
-			- this means that the image is broken
+			- The container remains stuck in a waiting state
+			- This means that the image is broken
 		- There might be problems when pulling from GHCR
-			- after further testing GHCR does not seem to be the problem
+			- After further testing GHCR does not seem to be the problem
 		- Error while container starts (ENOTFOUND)
-			- this seems to be caused by experimental fetch? [relevant github discussion](https://github.com/ajnart/homarr/pull/976)
-			- further research shows that the problem seems to be connected to DNS Settings
-			- probably occurs because container cant access internet
+			- This seems to be caused by experimental fetch? [relevant github discussion](https://github.com/ajnart/homarr/pull/976)
+			- Further research shows that the problem seems to be connected to DNS Settings
+			- Probably occurs because container cant access internet
 		- Due to the error above Azure could not be used, no solution has been found as of yet
 		- Asked on the official Azure discord, but no answers yet
 
 ## Vercel deployment
-- because azure did not work Vercel was chosen
-- the process is very simple [[4]](#4)
+- Because azure did not work Vercel was chosen
+- The process is very simple [[4]](#4)
 - Vercel has developed Next.js so there is great integration
-- configuration to use a custom domain is simple
+- Configuration to use a custom domain is simple
 
 ### Restrictions of Vercel
-- limited reply time for server actions
-	- depending on the plan chosen server actions only run for a limited amount of time
-	- the free tier only allows for 10 seconds
-	- this means that the server has to respond in 10 seconds or times out
-	- this is not possible if the user queries more than a few hundred songs from Spotify
+- Limited reply time for server actions
+	- Depending on the plan chosen, server actions only run for a limited amount of time
+	- The free tier only allows for 10 seconds
+	- This means that the server has to respond in 10 seconds or times out
+	- This is not possible if the user queries more than a few hundred songs from Spotify
 	- After some testing the limit seems to be about 400 Songs in a playlist
-	- possible solutions
-		- there is little to be done about the speed of the Spotify API
-		- implement multithreading
-		- optimize server actions
-		- neither was implemented because of time constraints
-		- most likely the app will be deployed on azure if the issue described above is fixed
+	- Possible solutions
+		- There is little to be done about the speed of the Spotify API
+		- Implement multithreading
+		- Optimize server actions
+		- Neither was implemented because of time constraints
+		- Most likely the app will be deployed on azure if the issue described above is fixed
 
 ## Resources
 <a id="1">[1]</a> GitHub Docs [Working with the Container registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) accessed 29.07.2023  
