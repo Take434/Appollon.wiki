@@ -104,5 +104,5 @@ Implementing connected types in this way is a rather dirty way of implementing i
 <a id="3">[3]<a/> Spotify Web API Reference [Get Playlist](https://developer.spotify.com/documentation/web-api/reference/get-playlist) last accessed 26.07.2023  
 <a id="4">[4]<a/> MySql Docs [Overview](https://dev.mysql.com/doc/) last accessed 27.07.2023  
 <a id="5">[5]<a/> Prisma Docs [Database Model](https://www.prisma.io/docs/concepts/components/prisma-schema/data-model) last accessed 26.07.2023  
-<a id="6">[6]<a/> Prisma Docs [Advanced Type-safety](https://www.prisma.io/docs/concepts/components/prisma-client/advanced-type-safety) last accessed 26.07.2023
-<a id="7">[7]<a/> Typescript Docs [Objects](https://www.typescriptlang.org/docs/handbook/2/objects.html)
+<a id="6">[6]<a/> Prisma Docs [Advanced Type-safety](https://www.prisma.io/docs/concepts/components/prisma-client/advanced-type-safety) last accessed 26.07.2023  
+<a id="7">[7]<a/> Typescript Docs [Objects](https://www.typescriptlang.org/docs/handbook/2/objects.html) last accessed 31.07.2023
