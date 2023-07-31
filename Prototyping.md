@@ -2,7 +2,7 @@ J. Detand, R. Bastiaens, B. Grimonprez and O. Rysman describe prototyping as any
 
 ## Functionalities
 To start developing an app it is necessary to have a clear idea of the wanted functionalities _CITATION NEEDED_ Therefore the first step is to brainstorm different features that should be implemented in Appollon. This was done together and simply written down as a short list. The asterisks indicate which features should have priority. 
-![](images/AppollonFeatureList.png)
+![](images/AppollonFeatureList.png)  
 (planned features, screenshot)  
 During this step it is import to keep the [Spotify API](Spotify%20Endpoints.md) in mind, because it provides the data. It is not possible to implement any features, if the API does not offer the needed data. 
 
@@ -29,10 +29,10 @@ from the playlist overview page it will be possible to select the different play
 As shown above the currently selected page will be highlighted by being moved up and having a circle around it.
 
 ## Wireframing
-The wireframing part of the prototyping process has its own wiki page, read more about it [here](Wireframing.md).
+The wireframing part of the prototyping process has its own wiki page, read more about it [here](Wireframing).
 
 ## Prototypes
-The actual prototypes for Appollon can be found [on this wiki page](Prototypes.md).
+The actual prototypes for Appollon can be found [on this wiki page](Prototypes).
 
 ## Conclusion
 The prototyping process is a very important part of the overall development of any application or website and it definitely made the actual implementation of Appollon much easier.  
