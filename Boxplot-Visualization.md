@@ -174,7 +174,7 @@ This component is called like this:
 ```
 The output visualization does not differ from the boxplot without popover.
 
-## Resources
+## References
 <a id="1">[1]</a> Brennan Whitfield, 2023 [Understanding Boxplots](https://builtin.com/data-science/boxplot) accessed 28.07.2023  
 <a id="2">[2]</a> Alice Ladkin, 2018 [Advantages & Disadvantages of a Box Plot](https://sciencing.com/create-boxplot-chart-5858878.html) accessed 28.07.2023  
 <a id="3">[3]</a> Stephanie Lem et. al, 2012 [The heuristic interpretation of box plots](https://www.sciencedirect.com/science/article/abs/pii/S0959475213000029) accessed 28.07.2023  
