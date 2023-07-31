@@ -47,7 +47,7 @@ The Idea was to have the deployment of Appollon done in Microsoft Azure.
 		- Neither was implemented because of time constraints
 		- Most likely the app will be deployed on azure if the issue described above is fixed
 
-## Resources
+## References
 <a id="1">[1]</a> GitHub Docs [Working with the Container registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) accessed 29.07.2023  
 <a id="2">[2]</a> pnpm Docs [pnpm CLI](https://pnpm.io/) accessed 29.07.2023  
 <a id="3">[3]</a> Microsoft Docs 2023 [Configure a GitHub Action to create a container instance](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-github-action?tabs=openid) accessed 29.07.2023  
