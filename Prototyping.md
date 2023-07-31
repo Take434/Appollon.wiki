@@ -1,13 +1,13 @@
 J. Detand, R. Bastiaens, B. Grimonprez and O. Rysman describe prototyping as any technique that can translate an idea into something concrete [[1]](#1). This also means, according to them, that "[any] prototype (...) has a specific objective/goal" ([[1](#1)] page 1). They go on to explain, that a prototype is meant to "better understand the complexity of a design" ([[1](#1)] page 2). While this study is not specifically focused on software development, the definition describes the goal of prototyping in UI design very well. It is important to better understand the complex design of a website and refine it to really fit a clients needs ([[2]](#2) section 2.1.3).
 
 ## Functionalities
-To start developing an app it is necessary to have a clear idea of the wanted functionalities _CITATION NEEDED_ Therefore the first step is to brainstorm different features that should be implemented in Appollon. This was done together and simply written down as a short list. The asterisks indicate which features should have priority. 
+To start developing an app it is necessary to have a clear idea of the wanted functionalities and requirenments  [[3]](#3). Therefore the first step is to brainstorm different features that should be implemented in Appollon. This was done together and simply written down as a short list. The asterisks indicate which features should have priority. 
 ![](images/AppollonFeatureList.png)
 (planned features, screenshot)  
 During this step it is import to keep the [Spotify API](Spotify%20Endpoints.md) in mind, because it provides the data. It is not possible to implement any features, if the API does not offer the needed data. 
 
 ## Information architecture
-When developing any application, the information architecture is essential to the user experience _CITATION NEEDED_. In the case of Appollon it was decided that the following features would be implemented
+When developing any application, the information architecture is essential to the user experience [[4]](#4). In the case of Appollon it was decided that the following features would be implemented
 - personal statistics
 	- overview over the top tracks
 	- users top genres
@@ -48,7 +48,7 @@ Prototyping
 - https://www.andromo.com/blog/how-to-prototype-mobile-apps/
 
 Information Architecture
-- https://www.uxmatters.com/mt/archives/2020/05/the-importance-of-information-architecture-to-ux-design.php
+
 - https://link.springer.com/article/10.1007/s12008-020-00697-2
 - https://www.browserstack.com/guide/importance-of-information-architecture
 
@@ -56,4 +56,5 @@ Information Architecture
 All images on this page are screenshots of our own work.
 <a id="1">[1]</a> Jan Detand et. al 2010 [The role of prototyping in product development](https://www.researchgate.net/publication/240045178_The_role_of_prototyping_in_product_development)  accessed on 24.07.2023  
 <a id="2">[2]</a> Carfagni, M., Fiorineschi, L., Furferi, R. _et al._ [Usefulness of prototypes in conceptual design: students’ view. _Int J Interact Des Manuf_ **14**, 1305–1319 (2020)](https://link.springer.com/article/10.1007/s12008-020-00697-2) accessed on 24.07.2023  
-
+<a id="3">[3]</a> [A Complete Guide to Web Development Process](https://www.turing.com/resources/web-development-process) accessed 31.07.2023  
+<a id="4">[4]</a> Anastasia Stefanuk 2020 [The Importance of Information Architecture to UX Design](https://www.uxmatters.com/mt/archives/2020/05/the-importance-of-information-architecture-to-ux-design.php) accessed 31.07.2023

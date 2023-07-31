@@ -1,10 +1,10 @@
-The next stage in the development progress is the creation of high fidelity prototypes with respect to colors and definitive layout decisions _CITATION NEEDED_. This is also achieved in Figma by using the wireframes as a basis and adding color, icons and actual images. For Appollon, two high fidelity prototypes were created with different colors and wireframes for some of the pages to make a direct comparison possible.
+The next stage in the development progress is the creation of high fidelity prototypes with respect to colors and definitive layout decisions. This is also achieved in Figma by using the wireframes as a basis and adding color, icons and actual images. For Appollon, two high fidelity prototypes were created with different colors and wireframes for some of the pages to make a direct comparison possible.
 
 ### First Design
-The goal of this design is a light, modern look. This is already present in the wireframe with the rounded corners and layout decisions but it is necessary to chose the colors to fit this aesthetic _CITATION NEEDED_.
+The goal of this design is a light, modern look. This is already present in the wireframe with the rounded corners and layout decisions but it is necessary to chose the colors to fit this aesthetic.
 
 #### Colors
-The first design focuses on a light color scheme with pastel accents. Violet serves as a primary color with a greyish blue being the secondary color. the background is white. This is the color palette created for the design, with many pastel colors fitting the scheme, the actual design only utilizes a few of these, but it is good to have several colors that can be used for messages an such _CITATION NEEDED_. 
+The first design focuses on a light color scheme with pastel accents. Violet serves as a primary color with a greyish blue being the secondary color. the background is white. This is the color palette created for the design, with many pastel colors fitting the scheme, the actual design only utilizes a few of these, but it is good to have several colors that can be used for messages an such. 
 ![](images/first_design_colors.png)  
 _screenshot of color palette for first design_  
 
@@ -16,7 +16,7 @@ The colors violet, white and blueish gray were chosen because of the contrast be
 The two images on the first and second page are free images from [pexels](https://pexels.com), their [licensing](https://www.pexels.com/license/) states, that these images can be used without any restrictions.
 
 ### Second Design
-In contrast to the first design this prototype aims to follow the current notion of dark color themes _CITATION NEEDED_. It also utilizes a different login page and there were some changes made to the homepage.
+In contrast to the first design this prototype aims to follow the current notion of dark color themes [[1]](#1). It also utilizes a different login page and there were some changes made to the homepage.
 
 #### Colors
 As mentioned above this design uses a darker color as the background, which means, that the primary and secondary colors have to be light enough to create a high contrast.
@@ -33,3 +33,5 @@ Another important difference to the first design is the homepage, which now incl
 
 ## Resources
 All images on this page are screenshot of our own work.
+
+<a id="1">[1]</a>  Yana Bondarchuk [50+ Dark Mode Usage Statistics For 2023 (Trends & Facts)](https://marketsplash.com/dark-mode-usage-statistics/#:~:text=The%20phrase%20%22dark%20mode%22%20began,dark%20mode%20over%20light%20mode.) accessed 31.07.2023

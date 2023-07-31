@@ -10,7 +10,7 @@ Here are the two wireframes created for the page:
 The name of the app is placed in a box at the top of the page and bold, to create a sense of visual hierarchy and provide clear branding. Beneath that is a short description of the app with the four options the user has on this page presented below. Both wireframes also incorporate space for an image. It is also important to note, that the option to connect the users account to Spotify, which is the most important action on this page, is very prominent on top of the other options in both designs.
 
 ### Home Page
-This is the page users will land on either after logging in or after opening the site, if they have already locked in previously. Therefore this page should aim to provide the user with an overview over the most important data and quick access to important features _CITATION NEEDED_.
+This is the page users will land on either after logging in or after opening the site, if they have already locked in previously. Therefore this page should aim to provide the user with an overview over the most important data and quick access to important features [[6]](#6).
 These are the three different wireframes for the homepage:  
 ![](images/wireframe_homepage.png)  
 All pages employ the navbar, discussed above, there is also a header with the apps logo, which has not yet been developed in stage of the prototyping process and an icon to open a dropdown with less important interactions, namely logout and the about page. This follows the concept discovered in this article [[5]](#5) (subsection 5) which describes, that the important actions, in this case the navigation, should be easily accessible while using the app one handed. In contrast the less important / destructive actions, for example logout, should be placed in the zone that is hard to reach with a thumb, so they are not accidently pressed [[5]](#5).  
@@ -23,7 +23,7 @@ This page represents a feature, that will not be implemented in the scope of the
 ### Analyze Playlist - Overview
 On this page the user will get an overview of his playlists. They can then click a playlist to get to a detailed analysis. 
 ![](images/wireframe_playlist_overview.png)  
-Because of the fact, that users have an unknown number of playlists a simple list is the best choice to present them _CITATION NEEDED_. It can be extended any number of times to fit the users amount of playlists. The two designs above also include a few details about the playlists, such as the title, the amount of songs in it and the creator. The only difference in design is the placement of the playlist cover. In the first design the cover is inside of the box symbolizing a playlist, this looks very static, especially compared to the second design in which the covers are offset and the boxes smaller, making for a more open and dynamic feel _CITATION NEEDED_.
+Because of the fact, that users have an unknown number of playlists a simple list is the best choice to present them. It can be extended any number of times to fit the users amount of playlists. The two designs above also include a few details about the playlists, such as the title, the amount of songs in it and the creator. The only difference in design is the placement of the playlist cover. In the first design the cover is inside of the box symbolizing a playlist, this looks very static, especially compared to the second design in which the covers are offset and the boxes smaller, making for a more open and dynamic feel.
 
 ### Personal statistics
 The personal statistics page is meant to display statistics describing the users recent listening activities on Spotify. The design of this page should be data focused and easy to understand.  
@@ -34,7 +34,7 @@ Furthermore the average audio features of the top songs are displayed as boxplot
 ### Analyze Playlist - Details
 This is the page detailing statistics of a specific playlist, it is reached by clicking on a playlist on the overview page. The wireframe looks as follows:  
 ![](images/wireframe_analyse_playlist.png)  
-At the top of the page there is a section describing which playlist is being viewed. Below that is are two pie charts showing the artists and associated with the playlist. The last component of this page is detailing the audio features of the songs in the playlist. This is done using the same boxplots that are present on the personal statistics page which has the effect that the user can better compare the average audio features of his top songs and playlists. The fact that they are in the same format enables this _CITATION NEEDED_.
+At the top of the page there is a section describing which playlist is being viewed. Below that is are two pie charts showing the artists and associated with the playlist. The last component of this page is detailing the audio features of the songs in the playlist. This is done using the same boxplots that are present on the personal statistics page which has the effect that the user can better compare the average audio features of his top songs and playlists. The fact that they are in the same format enables this.
 
 The next step is the actual [high fidelity prototyping](Prototypes.md)
 
@@ -44,3 +44,4 @@ The next step is the actual [high fidelity prototyping](Prototypes.md)
 <a id="3">[3]</a> interaction design foundation [what is wireframing](https://www.interaction-design.org/literature/topics/wireframing#:~:text=Wireframing%20is%20a%20process%20where,user%2Dfocused%20prototypes%20and%20products) accessed on 25.07.2023  
 <a id="4">[4]</a> Jamie Juviler 2022 [8 Login Screen Best Practices for your website or app](https://blog.hubspot.com/website/login-screen) accessed on 25.07.2023  
 <a id="5">[5]</a> Palak Sanghani 2023 [15 mobile app design best practices](https://www.thoughtspot.com/data-trends/best-practices/mobile-app-design-best-practices) accessed on 25.07.2023  
+<a id="6">[6]</a> Sandor Zelenka 2019 [5 Awesome App Home Pages: How Great Design Increases User Loyalty](https://uxstudioteam.com/ux-blog/app-home-pages/) accessed 31.07.2023  
