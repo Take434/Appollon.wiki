@@ -29,10 +29,10 @@ from the playlist overview page it will be possible to select the different play
 As shown above the currently selected page will be highlighted by being moved up and having a circle around it.
 
 ## Wireframing
-The wireframing part of the prototyping process has its own wiki page, read more about it [here](Wireframing.md).
+The wireframing part of the prototyping process has its own wiki page, read more about it [here](Wireframing).
 
 ## Prototypes
-The actual prototypes for Appollon can be found [on this wiki page](Prototypes.md).
+The actual prototypes for Appollon can be found [on this wiki page](Prototypes).
 
 ## Conclusion
 The prototyping process is a very important part of the overall development of any application or website and it definitely made the actual implementation of Appollon much easier.  

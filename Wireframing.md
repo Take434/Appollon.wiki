@@ -1,5 +1,5 @@
 Wireframing is another very important step in UX Design [[1]](#1). This process describes the creation of wireframes, which are simple concepts of the different pages of an app, that focus on structure and functionality opposed to the final design and details like colors [[1]](#1).  
-According to the definition, wireframes are not bound to any single medium, but can be created using special programs, plain html or with pen and paper ([[2]](#2), [[3]](#3)). In the case of Appollon, a dedicated Program, [Figma](https://www.figma.com/), was used to create the wireframes and prototypes.  
+According to the definition, wireframes are not bound to any single medium, but can be created using special programs, plain html or with pen and paper [[2]](#2)[[3]](#3). In the case of Appollon, a dedicated Program, [Figma](https://www.figma.com/), was used to create the wireframes and prototypes.  
 
 To start developing the wireframes it is important to know which pages are needed in the application, this has become obvious while developing the information architecture. In the following the wireframing process will be discussed for each page in the order they were developed in.
 
@@ -29,14 +29,14 @@ Because of the fact, that users have an unknown number of playlists a simple lis
 The personal statistics page is meant to display statistics describing the users recent listening activities on Spotify. The design of this page should be data focused and easy to understand.  
 ![](images/wireframe_stats_page.png)  
 This wireframe shows the users favorite genres and artists as easy to comprehend pie charts and uses a bar chart to give an overview of the listening activity form the last week.  
-Furthermore the average audio features of the top songs are displayed as boxplot diagrams. This was decided to be the the way audio features should be visualized on the site. A more detailed explanation of these plots, why they were chosen and how they are implemented can be found [here](Boxplot%20Visualization.md).
+Furthermore the average audio features of the top songs are displayed as boxplot diagrams. This was decided to be the the way audio features should be visualized on the site. A more detailed explanation of these plots, why they were chosen and how they are implemented can be found [here](Boxplot%20Visualization).
 
 ### Analyze Playlist - Details
 This is the page detailing statistics of a specific playlist, it is reached by clicking on a playlist on the overview page. The wireframe looks as follows:  
 ![](images/wireframe_analyse_playlist.png)  
 At the top of the page there is a section describing which playlist is being viewed. Below that is are two pie charts showing the artists and associated with the playlist. The last component of this page is detailing the audio features of the songs in the playlist. This is done using the same boxplots that are present on the personal statistics page which has the effect that the user can better compare the average audio features of his top songs and playlists. The fact that they are in the same format enables this.
 
-The next step is the actual [high fidelity prototyping](Prototypes.md)
+The next step is the actual [high fidelity prototyping](Prototypes)
 
 ## References
 <a id="1">[1]</a> Jaye Hannah 2023 [What exactly is wireframing? A comprehensive guide](https://careerfoundry.com/en/blog/ux-design/what-is-a-wireframe-guide/) accessed on 24.07.2023  

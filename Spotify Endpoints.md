@@ -131,11 +131,11 @@ $\rightarrow$ response with the data is sent back to the requester
 A common example for an API would be various logins. For example Paypal when purchasing items [[8]](#8).
 
 ## References
-<a id="1">[1]<a/> Spotify Docs [Quota Modes](https://developer.spotify.com/documentation/web-api/concepts/quota-modes)  
-<a id="2">[2]<a/> Spotify Docs [API Calls](https://developer.spotify.com/documentation/web-api/concepts/api-calls)  
-<a id="3">[3]<a/> Spotify Docs [Overview](https://developer.spotify.com/documentation/web-api)  
-<a id="4">[4]<a/> Spotify Docs [Scopes](https://developer.spotify.com/documentation/web-api/concepts/scopes)  
-<a id="5">[5]<a/> Spotify Docs [Rate Limits](https://developer.spotify.com/documentation/web-api/concepts/rate-limits)  
-<a id="6">[6]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)  
+<a id="1">[1]<a/> Spotify Docs [Quota Modes](https://developer.spotify.com/documentation/web-api/concepts/quota-modes) last accessed 21.07.2023  
+<a id="2">[2]<a/> Spotify Docs [API Calls](https://developer.spotify.com/documentation/web-api/concepts/api-calls) last accessed 20.07.2023  
+<a id="3">[3]<a/> Spotify Docs [Overview](https://developer.spotify.com/documentation/web-api) last accessed 21.07.2023  
+<a id="4">[4]<a/> Spotify Docs [Scopes](https://developer.spotify.com/documentation/web-api/concepts/scopes) last accessed 21.07.2023  
+<a id="5">[5]<a/> Spotify Docs [Rate Limits](https://developer.spotify.com/documentation/web-api/concepts/rate-limits) last accessed 21.07.2023  
+<a id="6">[6]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks) last accessed 21.07.2023  
 <a id="7">[7]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)  
-<a id="8">[8]<a/> IBM [What is an API?](https://www.ibm.com/topics/api)
+<a id="8">[8]<a/> IBM [What is an API?](https://www.ibm.com/topics/api) last accessed 24.07.2023
