@@ -1,6 +1,8 @@
 ### Targeted Audience
 
-The project generally revolves around Spotify users. The type of person can depend on whether they simply want to compare their statistics with friends and family or are interested in getting an in-depth insight into their listening behavior, like genres and artists or more specific: a breakdown of their playlists audio features. The age of most Spotify users ranges from 18 to 34 with 55% back in March 2018 in USA [[5]](#5).  
+The project generally revolves around Spotify users. Depending on the interest of the person, they can use different features within the application. Like comparing their statistics with friends and family or getting an in-depth insight into their listening behavior, like genres and artists or more specific: a breakdown of their playlists audio features. The age of most Spotify users ranges from 18 to 34 with 55% back in March 2018 in USA [[5]](#5).  
+
+Depending on the interest of the person, they can use different features within the application. Like comparing their statistics with friends and family or are interested
 
 ### What's the demand for it?
 

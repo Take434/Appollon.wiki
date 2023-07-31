@@ -28,7 +28,7 @@ export const apiPlaylist = z.object({
 });
 ```
 
-This is the response object received from the Spotify API when the application queries a single playlist [[3]](#3). The playlist object returned from the API actually offers many more information, but these are the properties, which are needed for our application.  
+This is the response object received from the Spotify API when the application queries a single playlist [[3]](#3). The playlist object returned from the API actually offers much more information, but these are the properties, which are needed for our application.  
 When the application queries multiple playlists, which is usually the case, a slightly different approach is used however.  
 First, a request to retrieve basic data about the playlists is emitted. The model that is returned, looks as followed (note that the apiSimplifiedPlaylistObject does not contain any tracks yet) [[1]](#1):
 

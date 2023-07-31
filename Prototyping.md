@@ -1,7 +1,7 @@
 J. Detand, R. Bastiaens, B. Grimonprez and O. Rysman describe prototyping as any technique that can translate an idea into something concrete [[1]](#1). This also means, according to them, that "[any] prototype (...) has a specific objective/goal" ([[1](#1)] page 1). They go on to explain, that a prototype is meant to "better understand the complexity of a design" ([[1](#1)] page 2). While this study is not specifically focused on software development, the definition describes the goal of prototyping in UI design very well. It is important to better understand the complex design of a website and refine it to really fit a clients needs ([[2]](#2) section 2.1.3).
 
 ## Functionalities
-To start developing an app it is necessary to have a clear idea of the wanted functionalities and requirenments  [[3]](#3). Therefore the first step is to brainstorm different features that should be implemented in Appollon. This was done together and simply written down as a short list. The asterisks indicate which features should have priority. 
+To start developing an app it is necessary to have a clear idea of the wanted functionalities and requirements [[3]](#3). Therefore the first step is to brainstorm different features that should be implemented in Appollon. This was done together and simply written down as a short list. The asterisks indicate which features should have priority. 
 ![](images/AppollonFeatureList.png)
 (planned features, screenshot)  
 During this step it is import to keep the [Spotify API](Spotify%20Endpoints.md) in mind, because it provides the data. It is not possible to implement any features, if the API does not offer the needed data. 
@@ -25,7 +25,7 @@ Due to the nature of the information architecture the navigation is pretty simpl
 ![](images/wireframe_navbar.png)  
 (wireframe for the nav-bar, screenshot)  
 The pages are, in order: home, personal statistics, playlist overview and history.  
-from the playlist overview page it will be possible to select the different playlists to analyze.  
+From the playlist overview page it will be possible to select the different playlists to analyze.  
 As shown above the currently selected page will be highlighted by being moved up and having a circle around it.
 
 ## Wireframing

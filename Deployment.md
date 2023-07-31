@@ -2,7 +2,7 @@ This page will give only a very short overview of the deployment process of Appo
 There might be an update in the future to describe the deployment in further detail, but due to length limitations in the context of the university project this page will be limited to notes for now.
 
 ## First Deployment Idea
-The Idea was to have the deployment of Appllon done in Microsoft Azure.
+The Idea was to have the deployment of Appollon done in Microsoft Azure.
 
 ## Problems with Azure
 - the Static Web App did not fit the project / did not work

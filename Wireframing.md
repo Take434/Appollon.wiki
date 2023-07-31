@@ -1,5 +1,5 @@
 Wireframing is another very important step in UX Design [[1]](#1). This process describes the creation of wireframes, which are simple concepts of the different pages of an app, that focus on structure and functionality opposed to the final design and details like colors [[1]](#1).  
-According to the definition, wireframes are not bound to any single medium, but can be created using special programs, plain html or with pen and paper [[2]](#2)[[3]](#3). In the case of Appollon, a dedicated Program, [Figma](https://www.figma.com/), was used to create the wireframes and prototypes.  
+According to the definition, wireframes are not bound to any single medium, but can be created using special programs, plain html or with pen and paper [[2]](#2)[[3]](#3). In the case of Appollon, a dedicated program, [Figma](https://www.figma.com/), was used to create the wireframes and prototypes.  
 
 To start developing the wireframes it is important to know which pages are needed in the application, this has become obvious while developing the information architecture. In the following the wireframing process will be discussed for each page in the order they were developed in.
 
@@ -28,7 +28,7 @@ Because of the fact, that users have an unknown number of playlists a simple lis
 ### Personal statistics
 The personal statistics page is meant to display statistics describing the users recent listening activities on Spotify. The design of this page should be data focused and easy to understand.  
 ![](images/wireframe_stats_page.png)  
-This wireframe shows the users favorite genres and artists as easy to comprehend pie charts and uses a bar chart to give an overview of the listening activity form the last week.  
+This wireframe shows the users favorite genres and artists as easy to comprehend pie charts and uses a bar chart to give an overview of the listening activity from the last week.  
 Furthermore the average audio features of the top songs are displayed as boxplot diagrams. This was decided to be the the way audio features should be visualized on the site. A more detailed explanation of these plots, why they were chosen and how they are implemented can be found [here](Boxplot%20Visualization).
 
 ### Analyze Playlist - Details
