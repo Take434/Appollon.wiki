@@ -1,4 +1,4 @@
-The Spotify API (Application Programming Interface, a deeper explanation can be found [here](#7)) has many different endpoints providing you unique data. These range from general data about available genres to querying public playlists, getting recommendations or even user-specific data about their profile and playlists. Besides get methods, Spotify allows certain post- / put- and delete methods. These perform actions such as removing/adding tracks to playlists or following / un-following artists [[2]](#2)[[3]](#3).  
+The Spotify API (Application Programming Interface, a deeper explanation can be found [here](#api)) has many different endpoints providing you unique data. These range from general data about available genres to querying public playlists, getting recommendations or even user-specific data about their profile and playlists. Besides get methods, Spotify allows certain post- / put- and delete methods. These perform actions such as removing/adding tracks to playlists or following / un-following artists [[2]](#2)[[3]](#3).  
 
 It is important to know, that some of these endpoints require different scopes. These scopes are essentially permissions that the user has to give the app to perform certain actions in behalf of them. For example, to get the liked songs of a user, the app needs the "user-library-read" scope to query the endpoint successfully [[4]](#4).  
 
@@ -131,7 +131,7 @@ The way an API functions, is as follows:
  3. Data is send to the API
  4. Response with the data is sent back to the requester
 
-A common example for an API would be Twitter. Twitter has an API, which lets other applications integrate the *Share on Twitter* button. [[8]](#8).
+A common example for an API would be Twitter. Twitter has an API, which lets other applications integrate the *Share on Twitter* button. [[7]](#7).
 
 ## References
 <a id="1">[1]<a/> Spotify Docs [Quota Modes](https://developer.spotify.com/documentation/web-api/concepts/quota-modes) last accessed 21.07.2023  
@@ -140,5 +140,4 @@ A common example for an API would be Twitter. Twitter has an API, which lets oth
 <a id="4">[4]<a/> Spotify Docs [Scopes](https://developer.spotify.com/documentation/web-api/concepts/scopes) last accessed 21.07.2023  
 <a id="5">[5]<a/> Spotify Docs [Rate Limits](https://developer.spotify.com/documentation/web-api/concepts/rate-limits) last accessed 21.07.2023  
 <a id="6">[6]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks) last accessed 21.07.2023  
-<a id="7">[7]<a/> Spotify Web API Reference [Get Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks)  
-<a id="8">[8]<a/> IBM [What is an API?](https://www.ibm.com/topics/api) last accessed 24.07.2023
+<a id="8">[7]<a/> IBM [What is an API?](https://www.ibm.com/topics/api) last accessed 24.07.2023
