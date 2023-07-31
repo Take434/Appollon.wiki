@@ -1,5 +1,5 @@
 Wireframing is another very important step in UX Design [[1]](#1). This process describes the creation of wireframes, which are simple concepts of the different pages of an app, that focus on structure and functionality opposed to the final design and details like colors [[1]](#1).  
-According to the definition, wireframes are not bound to any single medium, but can be created using special programs, plain html or with pen and paper ([[2]](#2), [[3]](#3)). In the case of Appollon, a dedicated Program, [Figma](https://www.figma.com/), was used to create the wireframes and prototypes.  
+According to the definition, wireframes are not bound to any single medium, but can be created using special programs, plain html or with pen and paper [[2]](#2)[[3]](#3). In the case of Appollon, a dedicated Program, [Figma](https://www.figma.com/), was used to create the wireframes and prototypes.  
 
 To start developing the wireframes it is important to know which pages are needed in the application, this has become obvious while developing the information architecture. In the following the wireframing process will be discussed for each page in the order they were developed in.
 
