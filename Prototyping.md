@@ -2,7 +2,7 @@ J. Detand, R. Bastiaens, B. Grimonprez and O. Rysman describe prototyping as any
 
 ## Functionalities
 To start developing an app it is necessary to have a clear idea of the wanted functionalities _CITATION NEEDED_ Therefore the first step is to brainstorm different features that should be implemented in Appollon. This was done together and simply written down as a short list. The asterisks indicate which features should have priority. 
-![](images/AppollonFeatureList.png)
+![](images/AppollonFeatureList.png)  
 (planned features, screenshot)  
 During this step it is import to keep the [Spotify API](Spotify%20Endpoints.md) in mind, because it provides the data. It is not possible to implement any features, if the API does not offer the needed data. 
 
