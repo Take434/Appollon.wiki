@@ -11,7 +11,7 @@ Prisma is the database framework. The decision to employ Prisma came from its ea
 NextJs is a fullstack framework. Meaning, that it assists in both back- and frontend developing. It implements directory-based routing, which is provided by the App-Router. It is based on the React library and makes use of its behavior. Furthermore, Nextjs has an experimental feature called server-actions. These give an easy option for requests to the server and are used in this application [[4]](#4).
 
 ## References
-<a id="1">[1]</a> Tailwind Documentation [Link](https://tailwindcss.com/docs/) accessed on 23.07.2023  
+<a id="1">[1]</a> Tailwind Docs[Overview](https://tailwindcss.com/docs/) accessed on 23.07.2023  
 <a id="2">[2]</a> Prisma Docs [Smart Queries](https://www.prisma.io/docs/guides/performance-and-optimization/query-optimization-performance) accessed on 23.07.2023  
 <a id="3">[3]</a> Prisma Docs [Overview](https://www.prisma.io/docs) accessed on 23.07.2023  
 <a id="4">[4]</a> NextJs Docs [Overview](https://nextjs.org/learn/foundations/about-nextjs/what-is-nextjs) accessed on 23.07.2023  
