@@ -3,7 +3,7 @@ J. Detand, R. Bastiaens, B. Grimonprez and O. Rysman describe prototyping as any
 ## Functionalities
 To start developing an app it is necessary to have a clear idea of the wanted functionalities and requirements [[3]](#3). Therefore the first step is to brainstorm different features that should be implemented in Appollon. This was done together and simply written down as a short list. The asterisks indicate which features should have priority. 
 ![](images/AppollonFeatureList.png)  
-(planned features, screenshot)  
+_planned features, screenshot_  
 During this step it is import to keep the Spotify API in mind, because it provides the data. It is not possible to implement any features, if the API does not offer the needed data. 
 
 ## Information architecture
@@ -23,7 +23,7 @@ There is already a hierarchy apparent here. "Personal Statistics", "Playlist Sta
 ## Navigation
 Due to the nature of the information architecture the navigation is pretty simple to conceptualize each of the categories will be its own page.  
 ![](images/wireframe_navbar.png)  
-(wireframe for the nav-bar, screenshot)  
+_wireframe for the nav-bar, screenshot_  
 The pages are, in order: home, personal statistics, playlist overview and history.  
 From the playlist overview page it will be possible to select the different playlists to analyze.  
 As shown above the currently selected page will be highlighted by being moved up and having a circle around it.
