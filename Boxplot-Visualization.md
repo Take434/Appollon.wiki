@@ -17,7 +17,7 @@ Boxplots are graphs used to represent a data set's
 	the distance between the upper and lower quartiles  
 
 Further information on boxplots can be found [here](https://en.wikipedia.org/wiki/Box_plot) and [here](https://builtin.com/data-science/boxplot).
-![](images/boxplot_parts.jpg)  
+`![](images/boxplot_parts.jpg) currently not visible because the license has to be checked`  
 _Different parts of a boxplot | image Michael Galarnyk taken from [[1]](#1)_  
 
 ## Advantages of boxplots
