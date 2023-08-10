@@ -15,13 +15,17 @@ There are already a handful of Apps, which displays data about users listening b
 
 Stats for Spotify has 4 main features:
 
-1. Displaying the top tracks ![](images/StatsForSpotify_TopTracks.png)
+1. Displaying the top tracks  
+`![](images/StatsForSpotify_TopTracks.png) currently not visible because the license has to be checked`  
 	_source: [[4]](#4)_
-2. Displaying the top artists ![](images/StatsForSpotify_TopArtists.png)
+2. Displaying the top artists  
+`![](images/StatsForSpotify_TopArtists.png) currently not visible because the license has to be checked`  
 	_source: [[4]](#4)_
-3. Displaying the top Genres ![](images/StatsForSpotify_TopGenres.png)
+3. Displaying the top Genres  
+  `![](images/StatsForSpotify_TopGenres.png) currently not visible because the license has to be checked`  
 	_source: [[4]](#4)_
-4. Displaying the recently played tracks ![](images/StatsForSpotify_RecentlyPlayed.png)
+4. Displaying the recently played tracks  
+`![](images/StatsForSpotify_RecentlyPlayed.png) currently not visible because the license has to be checked`  
 	_source: [[4]](#4)_
 
 Furthermore, it allows to change the time period of your rankings between the last 4 weeks, the last 6 months and of all time.
