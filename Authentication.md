@@ -10,7 +10,7 @@ As discussed in [1.2 Protocol Flow of the RFC](https://datatracker.ietf.org/doc/
 - It can then access the protected resource (Spotify Data) on the resource server (Spotify) while supplying the access token  
 
 ![](images/OAuth_abstract_flow.png)  
-_Abstract Protocol Flow from [here](https://datatracker.ietf.org/doc/html/rfc6749#section-1.2)_
+_Abstract Protocol Flow from [here](https://datatracker.ietf.org/doc/html/rfc6749#section-1.2)_ (_[license](https://www.rfc-editor.org/faq/#copyright)_)
 
 ## Spotify's Implementation
 Spotify allows for four different OAuth flows, depending on the use case [[2]](#2). Since Appollon is a long-running application and the user should grant permission only once, the authorization code flow [[3]](#3) is recommended by Spotify [[2]](#2). The other OAuth flows are not important for the scenario of Appollon [[2]](#2) and will not be discussed further.  
