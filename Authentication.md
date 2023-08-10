@@ -16,7 +16,7 @@ _Abstract Protocol Flow from [here](https://datatracker.ietf.org/doc/html/rfc674
 Spotify allows for four different OAuth flows, depending on the use case [[2]](#2). Since Appollon is a long-running application and the user should grant permission only once, the authorization code flow [[3]](#3) is recommended by Spotify [[2]](#2). The other OAuth flows are not important for the scenario of Appollon [[2]](#2) and will not be discussed further.  
 
 The important benefit of the authorization code flow is that users only have to give permission once, after that the application can keep accessing the necessary data without the user having to interfere [[3]](#3). The following graphic from the Spotify Docs illustrates how this works.  
-![](images/spotify-auth-code-flow.png)  
+`![](images/spotify-auth-code-flow.png) not visible because the license has to be checked`  
 _authorization code flow from [[3]](#3)_  
 
 - Appollon request authorization data from Spotify, providing the scopes that should be accessed
